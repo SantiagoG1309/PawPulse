@@ -1,5 +1,7 @@
 # PawPulse demo video script (target: 168 s, hard limit 180 s)
 
+> **Reference recording already built (152 s):** `media/demo-pawpulse.mp4` — a real screen capture of the app on a fresh database with a synthesised voice-over (Windows Zira TTS), produced by `scripts/record_demo.py` + `scripts/demo_segments.py`. It is ready to upload as an unlisted YouTube video. For the strongest submission, re-record it in your own voice using the timed table below; the narration in `scripts/demo_segments.py` is the same 13-beat structure.
+
 **Recording setup:** fresh database (`.\start.ps1 -ResetDb`), browser at 1280×800 or wider, 100% zoom, one tab at `http://localhost:8000`. Record screen + microphone (OBS Studio, Xbox Game Bar `Win+G`, or Loom). Do one dry run; keep the mouse deliberate. Total spoken word budget is about 420 words.
 
 | Time | On screen | Voice-over |

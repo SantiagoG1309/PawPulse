@@ -3,9 +3,14 @@
  * Usage: node scripts/make_cover.js
  */
 const path = require("path");
-const { chromium } = require(
-  process.env.PLAYWRIGHT_PKG || "C:/Users/kevxn/AppData/Local/ms-playwright-go/1.57.0/package"
-);
+// Uses a global/dev Playwright install (node package); override PLAYWRIGHT_PKG to point at one.
+let chromium;
+const pkg = process.env.PLAYWRIGHT_PKG || "C:/Users/kevxn/AppData/Local/ms-playwright-go/1.57.0/package";
+try {
+  ({ chromium } = require(pkg));
+} catch (e) {
+  ({ chromium } = require("playwright"));
+}
 const ROOT = path.resolve(__dirname, "..");
 const CHROME = process.env.CHROME_PATH || "C:/Program Files/Google/Chrome/Application/chrome.exe";
 

@@ -40,8 +40,8 @@ The hackathon awards a Main Track plus three USD 5,000 category prizes. PawPulse
 
 ## Submission assets checklist
 
-- Media Gallery: cover image (`media/cover.png`), screenshots of each tab, demo video link.
-- Public GitHub repository (MIT) and public live project link (see `docs/SUBMISSION_CHECKLIST.md`).
+- Media Gallery: cover image (`media/cover.png`), nine screenshots across all five tabs (`media/01-discover.png` … `media/06b-ops-economics.png`), and the 152 s demo video (`media/demo-pawpulse.mp4`, pending YouTube upload).
+- Public GitHub repository (MIT): https://github.com/SantiagoG1309/PawPulse
 - Public Kaggle notebook: `notebooks/01_modeling_and_validation.ipynb`.
 - Writeup: `WRITEUP.md` (1,418 words).
 

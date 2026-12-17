@@ -25,6 +25,7 @@ MEDIA = [
     "05-furkeep.png",
     "06-ops-top.png",
     "06b-ops-economics.png",
+    "demo-pawpulse.mp4",
 ]
 
 

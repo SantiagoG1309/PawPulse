@@ -23,4 +23,6 @@ build/
 .kaggle/
 kaggle.json
 kaggle_submission/_local/
+# Media scratch (generated narration segments / raw recordings)
+media/_audio/
 media/*.tmp

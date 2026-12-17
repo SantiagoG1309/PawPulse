@@ -11,7 +11,7 @@ This folder holds copy-ready artefacts for the Kaggle **Submit** form. Everythin
 | Public GitHub repository (MIT) | https://github.com/SantiagoG1309/PawPulse |
 | Public Kaggle notebook | _upload `notebooks/01_modeling_and_validation.ipynb` → paste URL here_ |
 | Live project link | _deploy `Dockerfile` (Hugging Face Spaces / Render / VPS) → paste URL here_ |
-| Demo video (≤ 3 min, YouTube) | _upload `media/demo-pawpulse.mp4` or record with `DEMO_SCRIPT.md` → paste URL here_ |
+| Demo video (152 s, ≤ 180 s limit) | Ready: [`media/demo-pawpulse.mp4`](media/demo-pawpulse.mp4) (1280×720 H.264/AAC, synthetic Windows Zira voice-over). _Upload to YouTube → paste URL here_ |
 
 ## Submission fields
 
@@ -32,6 +32,7 @@ This folder holds copy-ready artefacts for the Kaggle **Submit** form. Everythin
 - [x] Purely digital fundraising (no physical merchandise, warehousing or delivery logistics).
 - [x] All payments, sponsor money and payouts labelled simulated (`sim_dona_*`, `sim_furk_*`, `simulated_paid`).
 - [x] OSI-approved licence (MIT).
+- [x] Demo video rendered locally (`media/demo-pawpulse.mp4`, 152 s, screen capture of the real app on a fresh DB with synthesised voice-over).
 - [ ] Video uploaded to YouTube and linked (requires user's account).
 - [ ] Live public URL deployed (Dockerfile ready; requires a hosting account).
 - [ ] Kaggle notebook published and writeup submitted (requires user's Kaggle login).
