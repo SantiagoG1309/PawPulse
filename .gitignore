@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Runtime state (SQLite is auto-seeded on first start; never commit it)
+data/pawpulse.db
+data/pawpulse.db-*
+*.sqlite
+*.sqlite3
+
+# Notebook execution scratch
+notebooks/.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Local secrets / submission scratch
+.env
+.env.*
+.kaggle/
+kaggle.json
+kaggle_submission/_local/
+media/*.tmp

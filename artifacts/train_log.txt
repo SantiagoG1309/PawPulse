@@ -1,0 +1,136 @@
+Training stall model...
+Training funding model + goal optimizer...
+Training donor propensity model...
+Training fraud engine...
+{
+  "stall_models": {
+    "heuristic": {
+      "auc": 0.7356,
+      "pr_auc": 0.4884,
+      "brier": 0.2051
+    },
+    "logreg": {
+      "auc": 0.7437,
+      "pr_auc": 0.5049,
+      "brier": 0.161
+    },
+    "lgbm_tab": {
+      "auc": 0.7478,
+      "pr_auc": 0.5121,
+      "brier": 0.1591
+    },
+    "lgbm_main": {
+      "auc": 0.7466,
+      "pr_auc": 0.5106,
+      "brier": 0.1595
+    }
+  },
+  "stall_temporal": {
+    "roc_auc": 0.7606,
+    "pr_auc": 0.5323,
+    "brier": 0.164
+  },
+  "funding": {
+    "logreg_auc": 0.7787,
+    "lgbm_auc": 0.764,
+    "ensemble_auc": 0.779,
+    "ensemble_pr_auc": 0.7624,
+    "policy": {
+      "n_test_contexts": 764,
+      "goal_grid": {
+        "min": 100.0,
+        "max": 5000.0,
+        "step": 50.0
+      },
+      "constraint_min_p_full": 0.55,
+      "pawpulse_ai_policy": {
+        "mean_released_myr": 147.71,
+        "full_funding_rate": 0.5825,
+        "median_goal_myr": 250.0
+      },
+      "baseline_rescuer_requested_goal": {
+        "mean_released_myr": 120.85,
+        "full_funding_rate": 0.4817,
+        "median_goal_myr": 250.0
+      },
+      "baseline_heuristic_goal": {
+        "mean_released_myr": 131.28,
+        "full_funding_rate": 0.4804,
+        "median_goal_myr": 300.0
+      },
+      "oracle_upper_bound": {
+        "mean_released_myr": 305.04,
+        "full_funding_rate": 0.8979,
+        "median_goal_myr": 250.0
+      },
+      "uplift_vs_rescuer_goal_myr_per_campaign": 26.86,
+      "uplift_vs_rescuer_goal_pct": 22.2,
+      "uplift_bootstrap_95ci_myr": [
+        12.77,
+        40.98
+      ],
+      "delta_full_funding_rate_vs_rescuer": 0.1008,
+      "mean_model_p_full_selected": 0.6061,
+      "mean_goal_ai": 265.3,
+      "mean_goal_base": 368.6
+    },
+    "mc_1000": {
+      "pawpulse_ai_released_myr": 147709.0,
+      "baseline_rescuer_released_myr": 120851.0,
+      "median_extra_funds_myr": 20530.0,
+      "ci95_extra_funds_myr": [
+        9730.0,
+        30960.0
+      ],
+      "prob_ai_beats_baseline": 1.0
+    }
+  },
+  "donor": {
+    "logreg_auc": 0.6946,
+    "lgbm_auc": 0.6873,
+    "ensemble_auc": 0.6937,
+    "ensemble_pr_auc": 0.1885,
+    "ranking": {
+      "p_model": {
+        "ndcg_at_3": 0.2611,
+        "hit_rate_at_3": 0.5069
+      },
+      "p_base": {
+        "ndcg_at_3": 0.2518,
+        "hit_rate_at_3": 0.4872
+      },
+      "p_lgbm": {
+        "ndcg_at_3": 0.2529,
+        "hit_rate_at_3": 0.503
+      },
+      "p_pop": {
+        "ndcg_at_3": 0.1375,
+        "hit_rate_at_3": 0.3136
+      }
+    },
+    "amount": {
+      "mae_myr_all": 32.9,
+      "mae_myr_donors_only": 10.42,
+      "baseline_mae_myr_donors_only": 21.72,
+      "mean_actual_gift": 41.43,
+      "median_actual_gift": 35.0
+    }
+  },
+  "fraud": {
+    "iforest": 0.2752,
+    "logreg": 0.4342,
+    "lgbm": 0.4074,
+    "hybrid": 0.435,
+    "operating": {
+      "candidate_threshold": 0.5462,
+      "precision": 0.75,
+      "recall": 0.1707
+    },
+    "thresholds": {
+      "block_prob": 0.5462,
+      "review_prob": 0.2731,
+      "flagged_block_rate": 0.0152
+    }
+  },
+  "seconds": 128.4
+}

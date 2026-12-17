@@ -1,0 +1,11 @@
+.venv
+.git
+.gitignore
+.pytest_cache
+**/__pycache__
+**/*.pyc
+data/pawpulse.db
+data/pawpulse.db-*
+kaggle_submission
+notebooks/.ipynb_checkpoints
+media/*.mp4

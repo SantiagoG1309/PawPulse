@@ -1,0 +1,27 @@
+# PawPulse demo video script (target: 168 s, hard limit 180 s)
+
+**Recording setup:** fresh database (`.\start.ps1 -ResetDb`), browser at 1280×800 or wider, 100% zoom, one tab at `http://localhost:8000`. Record screen + microphone (OBS Studio, Xbox Game Bar `Win+G`, or Loom). Do one dry run; keep the mouse deliberate. Total spoken word budget is about 420 words.
+
+| Time | On screen | Voice-over |
+|---|---|---|
+| 0:00–0:08 | Browser opens `http://localhost:8000`. **Discover** loads with hero card and mission feed. | "Every ringgit reaches a rescue before the deadline. This is PawPulse, an AI-guided micro-fundraising engine for PetFinder.my rescuers." |
+| 0:08–0:22 | Scroll to the **Your AI donor digest**, point to the three ranked missions with expected gift in ringgit. | "PawPulse starts with the donor. Our hybrid propensity and amount models rank the three missions this donor is most likely to complete, with an expected gift in ringgit instead of a generic list." |
+| 0:22–0:40 | Scroll to the feed. Type `Kopi` in search, then clear. Click **Open**, **Funded**. Click a mission card to open its detail modal, close it. | "The feed is ordered by the stall model: pets most likely to wait more than thirty days without adoption come first, with readable reasons. Search, species chips and status filters make the catalogue easy to browse." |
+| 0:40–0:58 | Hover a mission card, click **Donate**, enter name `Aisyah Rahman`, amount `50`, keep the 2% top-up checked. Click the donate button. Receipt appears with `sim_dona_` reference. | "Donating takes one step. Fifty ringgit, plus an optional two percent tip, goes through a simulated FPX hook into escrow. If this mission misses its deadline, the donor is refunded automatically. Nothing is charged in test mode." |
+| 0:58–1:12 | Go to **Rescuer Studio**. Click preset **Real rescue (verified)**. Click **Analyze with AI**. | "Now the rescuer side. Rescuer Studio asks four classical models one question: what goal gives the best chance of funding? Let's load a verified rescue." |
+| 1:12–1:28 | Point to the AI goal, P(funded) comparison, funding curve, counterfactual suggestions. | "The funding ensemble scores ninety-nine candidate goals, never recommends a probability below fifty-five percent, and picks the goal that maximises expected released funds. The curve shows why, and the suggestions show how many extra photos or a sponsor match would help." |
+| 1:28–1:38 | Click **Publish mission**, then **View in feed** or return to Discover and search the new pet name. | "Publish, and the mission is live because the Fraud Shield cleared this rescuer. It immediately joins the donor feed." |
+| 1:38–1:54 | Back in Studio, click **Red-flag test**. Click **Analyze with AI**. Show the BLOCK decision, risk score and triggered rules. Publish or show that it stays blocked. | "Now a fraud test. A new account, six campaigns in thirty days, reused photos and forty donations an hour. The hybrid of supervised learning and anomaly detection blocks it with a risk score above ninety and nine explainable rules." |
+| 1:54–2:06 | Go to **Community**. Show the three challenges and leaderboard. Submit or show a verified action result. | "Community challenges reward real sharing and original rescue stories. Every submission goes through nonces, dwell-time checks, honeypot fields, rate limits and content filters, so the leaderboard reflects people, not bots." |
+| 2:06–2:18 | Go to **FurKeep**. Click **Subscribe for RM 5 (simulated)** with the pre-filled details. Show the allocation card. | "FurKeep is our premium tier: RM 5 a month sends RM 3 to the rescue pool, routed by urgency to the most urgent open mission, and RM 2 to operations. This is what makes the unit economics work." |
+| 2:18–2:42 | Go to **Ops & Impact**. Show metric tiles, ledger buckets, simulated payouts. Scroll to **Flagged donations**, approve one held donation. Show **Fraud Shield queue** (approve or reject one). | "Ops shows the full picture: every bucket of the ledger, simulated payouts after the five percent success fee, held donations that only enter escrow after human approval, and the Fraud Shield queue where reviewers see model probabilities and triggered rules." |
+| 2:42–2:56 | Scroll to **Live unit economics calculator**. Point to funds raised RM 6,071, revenue RM 638.53, infra cost RM 72, net margin 88.7%. | "At one thousand active users, PawPulse raises six thousand and seventy-one ringgit for rescues, earns six hundred and thirty-nine, and spends seventy-two ringgit on hosting and infrastructure, including four thousandths of a ringgit on measured CPU inference. That is an eighty-eight point seven percent margin." |
+| 2:56–3:00 | End on the unit economics panel or a title card: PawPulse, MIT licence, GitHub repo, notebook. | "PawPulse: AI that turns small pledges into funded rescues. Thank you." |
+
+## Recording checklist
+
+- [ ] Fresh DB: `.\start.ps1 -ResetDb` (or `./start.sh --reset-db`), wait for `http://localhost:8000/health` to return `ok`.
+- [ ] Test the exact click path once before recording so seeded names and buttons match.
+- [ ] Close notifications, hide browser bookmarks bar, use a clean profile at 1280×800 minimum.
+- [ ] Keep total runtime under 180 s; trim the Community and Ops segments first if over time.
+- [ ] Upload unlisted YouTube video, add the link to the Kaggle Media Gallery and `docs/SUBMISSION_CHECKLIST.md`.

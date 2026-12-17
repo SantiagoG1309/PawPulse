@@ -1,0 +1,701 @@
+rescuer_id,rescuer_name,org_type,state,trust_score,verified,joined_months,response_rate
+R0000,Nurul H. (Selangor) #000,individual,Selangor,0.5829,0,37,0.676
+R0001,Wei Jie (Pulau Pinang) #001,individual,Pulau Pinang,0.726,0,61,0.722
+R0002,Aisyah R. (Selangor) #002,individual,Selangor,0.9437,1,30,0.788
+R0003,Kavitha S. (Johor) #003,individual,Johor,0.5815,1,58,0.656
+R0004,Faizal M. (Johor) #004,individual,Johor,0.544,0,67,0.487
+R0005,Mei Ling (Negeri Sembilan) #005,individual,Negeri Sembilan,0.5766,1,15,0.513
+R0006,Hafiz A. (Kuala Lumpur) #006,individual,Kuala Lumpur,0.7386,1,99,0.733
+R0007,Siti Z. (Perak) #007,individual,Perak,0.9152,1,38,0.844
+R0008,Daniel T. (Perak) #008,individual,Perak,0.813,1,28,0.691
+R0009,Priya N. (Selangor) #009,individual,Selangor,0.6251,1,78,0.606
+R0010,Riverside Rescue Animal Aid 010,shelter,Selangor,0.5562,1,33,0.683
+R0011,Joanne L. (Pulau Pinang) #011,individual,Pulau Pinang,0.5112,1,84,0.519
+R0012,Zulhelmi (Kedah) #012,individual,Kedah,0.7122,1,8,0.709
+R0013,Homeward Bound Shelter 013,shelter,Selangor,0.7157,1,19,0.609
+R0014,Safe Paws TNR Group 014,shelter,Terengganu,0.5802,1,34,0.689
+R0015,Paws & Hearts Foster Circle 015,shelter,Negeri Sembilan,0.3272,1,25,0.447
+R0016,Tabby Tales Animal Aid 016,shelter,Negeri Sembilan,0.8607,1,54,0.819
+R0017,Rizal I. (Selangor) #017,individual,Selangor,0.6337,1,70,0.685
+R0018,Little Whiskers Rescue 018,shelter,Perak,0.9295,1,18,0.926
+R0019,Jason W. (Negeri Sembilan) #019,individual,Negeri Sembilan,0.4445,1,23,0.549
+R0020,Bright Paws TNR Group 020,shelter,Kedah,0.9772,1,124,0.931
+R0021,Wei Jie (Selangor) #021,individual,Selangor,0.7316,1,68,0.701
+R0022,Meow Mission Animal Aid 022,shelter,Selangor,0.784,1,120,0.707
+R0023,Kavitha S. (Terengganu) #023,individual,Terengganu,0.3842,1,22,0.419
+R0024,Faizal M. (Pahang) #024,individual,Pahang,0.3407,1,90,0.359
+R0025,Riverside Rescue Shelter 025,shelter,Pulau Pinang,0.3766,1,19,0.528
+R0026,Hafiz A. (Selangor) #026,individual,Selangor,0.5198,0,28,0.635
+R0027,Siti Z. (Melaka) #027,individual,Melaka,0.6063,1,5,0.567
+R0028,Homeward Bound Animal Aid 028,shelter,Kedah,0.6276,1,77,0.687
+R0029,Safe Paws Care Collective 029,shelter,Selangor,0.7625,1,28,0.743
+R0030,Amir K. (Negeri Sembilan) #030,individual,Negeri Sembilan,0.6881,1,84,0.695
+R0031,Tabby Tales Shelter 031,shelter,Selangor,0.8145,1,26,0.744
+R0032,Zulhelmi (Negeri Sembilan) #032,individual,Negeri Sembilan,0.7778,1,37,0.751
+R0033,Sharon O. (Selangor) #033,individual,Selangor,0.6074,0,41,0.578
+R0034,Hope Haven Animal Aid 034,shelter,Labuan,0.5961,1,32,0.611
+R0035,Arun P. (Selangor) #035,individual,Selangor,0.5574,1,37,0.664
+R0036,Wagging Tails Rescue 036,shelter,Pulau Pinang,0.4611,1,50,0.506
+R0037,Rizal I. (Melaka) #037,individual,Melaka,0.6531,1,52,0.692
+R0038,Nadia S. (Perak) #038,individual,Perak,0.524,1,69,0.622
+R0039,Jason W. (Selangor) #039,individual,Selangor,0.5327,1,23,0.627
+R0040,Riverside Rescue Animal Aid 040,shelter,Selangor,0.72,1,60,0.72
+R0041,Wei Jie (Kuala Lumpur) #041,individual,Kuala Lumpur,0.6686,1,55,0.617
+R0042,Catnip Corner Rescue 042,shelter,Kuala Lumpur,0.5352,1,59,0.559
+R0043,Kavitha S. (Negeri Sembilan) #043,individual,Negeri Sembilan,0.5118,1,16,0.626
+R0044,Faizal M. (Kuala Lumpur) #044,individual,Kuala Lumpur,0.3275,1,47,0.427
+R0045,Mei Ling (Melaka) #045,individual,Melaka,0.6007,1,15,0.596
+R0046,Hafiz A. (Putrajaya) #046,individual,Putrajaya,0.763,1,37,0.742
+R0047,Second Chance Care Collective 047,shelter,Negeri Sembilan,0.8278,1,96,0.753
+R0048,Daniel T. (Pulau Pinang) #048,individual,Pulau Pinang,0.5556,0,27,0.622
+R0049,Hope Haven Shelter 049,shelter,Negeri Sembilan,0.6461,1,72,0.598
+R0050,Bright Paws TNR Group 050,shelter,Sarawak,0.8195,1,47,0.814
+R0051,Joanne L. (Johor) #051,individual,Johor,0.6415,1,55,0.691
+R0052,Zulhelmi (Perak) #052,individual,Perak,0.665,1,40,0.681
+R0053,Sharon O. (Kuala Lumpur) #053,individual,Kuala Lumpur,0.282,0,42,0.459
+R0054,Kind Paws Rescue 054,shelter,Melaka,0.8892,1,93,0.87
+R0055,Arun P. (Selangor) #055,individual,Selangor,0.3338,1,56,0.391
+R0056,Hui Min (Negeri Sembilan) #056,individual,Negeri Sembilan,0.8506,0,78,0.748
+R0057,Rizal I. (Kelantan) #057,individual,Kelantan,0.6422,0,29,0.64
+R0058,Homeward Bound Animal Aid 058,shelter,Negeri Sembilan,0.824,1,63,0.824
+R0059,Jason W. (Selangor) #059,individual,Selangor,0.6304,1,44,0.702
+R0060,Nurul H. (Selangor) #060,individual,Selangor,0.3789,1,51,0.42
+R0061,Wei Jie (Sarawak) #061,individual,Sarawak,0.8803,1,99,0.833
+R0062,Aisyah R. (Melaka) #062,individual,Melaka,0.541,1,31,0.57
+R0063,Kavitha S. (Selangor) #063,individual,Selangor,0.5986,1,83,0.664
+R0064,Faizal M. (Sarawak) #064,individual,Sarawak,0.6644,1,74,0.649
+R0065,Bright Paws Care Collective 065,shelter,Perak,0.8377,1,38,0.686
+R0066,Hafiz A. (Pulau Pinang) #066,individual,Pulau Pinang,0.5327,0,58,0.575
+R0067,Siti Z. (Sabah) #067,individual,Sabah,0.7346,1,34,0.709
+R0068,Sunshine Shelter TNR Group 068,shelter,Johor,0.6102,1,21,0.596
+R0069,Priya N. (Pahang) #069,individual,Pahang,0.4609,1,43,0.492
+R0070,Riverside Rescue Animal Aid 070,shelter,Kuala Lumpur,0.8153,1,44,0.693
+R0071,Joanne L. (Selangor) #071,individual,Selangor,0.7427,1,26,0.653
+R0072,Catnip Corner Rescue 072,shelter,Kuala Lumpur,0.9646,1,17,0.911
+R0073,Sharon O. (Melaka) #073,individual,Melaka,0.7823,1,22,0.683
+R0074,Farah D. (Johor) #074,individual,Johor,0.5587,1,16,0.631
+R0075,Arun P. (Melaka) #075,individual,Melaka,0.353,0,23,0.484
+R0076,Hui Min (Perak) #076,individual,Perak,0.6973,1,17,0.678
+R0077,Second Chance Care Collective 077,shelter,Melaka,0.805,1,91,0.759
+R0078,Little Whiskers Rescue 078,shelter,Pulau Pinang,0.7222,1,12,0.604
+R0079,Jason W. (Kuala Lumpur) #079,individual,Kuala Lumpur,0.5398,1,31,0.597
+R0080,Bright Paws TNR Group 080,shelter,Melaka,0.5605,1,86,0.579
+R0081,Wagging Tails Foster Circle 081,shelter,Melaka,0.9634,1,28,0.892
+R0082,Meow Mission Animal Aid 082,shelter,Selangor,0.7276,0,23,0.645
+R0083,Kavitha S. (Perak) #083,individual,Perak,0.6816,1,75,0.642
+R0084,Faizal M. (Kuala Lumpur) #084,individual,Kuala Lumpur,0.8159,1,100,0.808
+R0085,Riverside Rescue Shelter 085,shelter,Terengganu,0.5848,1,25,0.665
+R0086,Hafiz A. (Selangor) #086,individual,Selangor,0.6974,1,71,0.669
+R0087,Siti Z. (Johor) #087,individual,Johor,0.593,1,17,0.557
+R0088,Daniel T. (Pulau Pinang) #088,individual,Pulau Pinang,0.8216,1,22,0.714
+R0089,Priya N. (Johor) #089,individual,Johor,0.9344,0,17,0.93
+R0090,Paws & Hearts Rescue 090,shelter,Pahang,0.6461,1,53,0.728
+R0091,Joanne L. (Sabah) #091,individual,Sabah,0.3281,1,46,0.386
+R0092,Second Chance TNR Group 092,shelter,Kuala Lumpur,0.8876,1,31,0.805
+R0093,Little Whiskers Foster Circle 093,shelter,Perak,0.5811,1,19,0.676
+R0094,Farah D. (Negeri Sembilan) #094,individual,Negeri Sembilan,0.6118,1,65,0.635
+R0095,Bright Paws Care Collective 095,shelter,Melaka,0.6228,1,10,0.694
+R0096,Hui Min (Terengganu) #096,individual,Terengganu,0.586,1,26,0.605
+R0097,Rizal I. (Perak) #097,individual,Perak,0.7482,1,66,0.775
+R0098,Nadia S. (Melaka) #098,individual,Melaka,0.7184,1,39,0.721
+R0099,Jason W. (Selangor) #099,individual,Selangor,0.7999,1,28,0.741
+R0100,Riverside Rescue Animal Aid 100,shelter,Selangor,0.6933,1,24,0.712
+R0101,Good Boy Guild Care Collective 101,shelter,Kuala Lumpur,0.6281,1,62,0.684
+R0102,Aisyah R. (Pulau Pinang) #102,individual,Pulau Pinang,0.736,1,66,0.745
+R0103,Homeward Bound Shelter 103,shelter,Kuala Lumpur,0.8472,1,68,0.875
+R0104,Safe Paws TNR Group 104,shelter,Perak,0.7931,1,30,0.739
+R0105,Mei Ling (Selangor) #105,individual,Selangor,0.8056,1,18,0.821
+R0106,Hafiz A. (Johor) #106,individual,Johor,0.7688,1,28,0.76
+R0107,Siti Z. (Kuala Lumpur) #107,individual,Kuala Lumpur,0.577,1,42,0.564
+R0108,Daniel T. (Sarawak) #108,individual,Sarawak,0.7919,1,100,0.8
+R0109,Priya N. (Selangor) #109,individual,Selangor,0.3433,1,38,0.365
+R0110,Amir K. (Selangor) #110,individual,Selangor,0.7635,1,23,0.782
+R0111,Wagging Tails Foster Circle 111,shelter,Johor,0.8197,0,102,0.75
+R0112,Meow Mission Animal Aid 112,shelter,Selangor,0.7323,1,45,0.668
+R0113,Sharon O. (Johor) #113,individual,Johor,0.4727,1,12,0.591
+R0114,Kind Paws Rescue 114,shelter,Selangor,0.2968,1,49,0.471
+R0115,Riverside Rescue Shelter 115,shelter,Sabah,0.8495,1,20,0.797
+R0116,Hui Min (Pahang) #116,individual,Pahang,0.3899,1,68,0.557
+R0117,Rizal I. (Pulau Pinang) #117,individual,Pulau Pinang,0.4036,1,17,0.503
+R0118,Homeward Bound Animal Aid 118,shelter,Selangor,0.838,1,29,0.757
+R0119,Safe Paws Care Collective 119,shelter,Kuala Lumpur,0.7852,1,39,0.728
+R0120,Paws & Hearts Rescue 120,shelter,Sabah,0.7332,1,49,0.709
+R0121,Tabby Tales Shelter 121,shelter,Selangor,0.6093,1,52,0.638
+R0122,Second Chance TNR Group 122,shelter,Kelantan,0.6707,1,64,0.726
+R0123,Kavitha S. (Perak) #123,individual,Perak,0.5303,1,37,0.594
+R0124,Hope Haven Animal Aid 124,shelter,Kelantan,0.5611,1,23,0.671
+R0125,Bright Paws Care Collective 125,shelter,Selangor,0.8039,1,68,0.757
+R0126,Wagging Tails Rescue 126,shelter,Selangor,0.9087,1,34,0.884
+R0127,Meow Mission Shelter 127,shelter,Selangor,0.6858,1,28,0.666
+R0128,Sunshine Shelter TNR Group 128,shelter,Selangor,0.5195,1,22,0.545
+R0129,Priya N. (Selangor) #129,individual,Selangor,0.8098,1,22,0.776
+R0130,Amir K. (Terengganu) #130,individual,Terengganu,0.3906,1,36,0.453
+R0131,Joanne L. (Kedah) #131,individual,Kedah,0.5117,1,12,0.456
+R0132,Catnip Corner Rescue 132,shelter,Pulau Pinang,0.836,1,30,0.75
+R0133,Sharon O. (Perak) #133,individual,Perak,0.6943,1,21,0.634
+R0134,Farah D. (Selangor) #134,individual,Selangor,0.5127,1,12,0.526
+R0135,Arun P. (Kelantan) #135,individual,Kelantan,0.4704,1,31,0.585
+R0136,Tabby Tales Animal Aid 136,shelter,Selangor,0.7173,1,37,0.768
+R0137,Rizal I. (Negeri Sembilan) #137,individual,Negeri Sembilan,0.5511,0,42,0.564
+R0138,Little Whiskers Rescue 138,shelter,Johor,0.7786,1,19,0.817
+R0139,Jason W. (Selangor) #139,individual,Selangor,0.7406,1,38,0.803
+R0140,Nurul H. (Putrajaya) #140,individual,Putrajaya,0.867,0,28,0.801
+R0141,Wei Jie (Kuala Lumpur) #141,individual,Kuala Lumpur,0.5906,1,34,0.578
+R0142,Aisyah R. (Selangor) #142,individual,Selangor,0.5578,0,53,0.578
+R0143,Kavitha S. (Perak) #143,individual,Perak,0.786,1,50,0.805
+R0144,Faizal M. (Selangor) #144,individual,Selangor,0.7326,1,21,0.724
+R0145,Riverside Rescue Shelter 145,shelter,Kuala Lumpur,0.8541,0,80,0.79
+R0146,Hafiz A. (Terengganu) #146,individual,Terengganu,0.6924,1,53,0.747
+R0147,Siti Z. (Sarawak) #147,individual,Sarawak,0.4829,0,18,0.504
+R0148,Daniel T. (Kuala Lumpur) #148,individual,Kuala Lumpur,0.6788,1,24,0.695
+R0149,Safe Paws Care Collective 149,shelter,Perak,0.3944,1,28,0.438
+R0150,Amir K. (Pahang) #150,individual,Pahang,0.464,0,48,0.408
+R0151,Tabby Tales Shelter 151,shelter,Putrajaya,0.5148,1,46,0.586
+R0152,Zulhelmi (Selangor) #152,individual,Selangor,0.6404,1,55,0.714
+R0153,Little Whiskers Foster Circle 153,shelter,Johor,0.7585,1,57,0.705
+R0154,Farah D. (Pulau Pinang) #154,individual,Pulau Pinang,0.3422,0,60,0.335
+R0155,Bright Paws Care Collective 155,shelter,Perak,0.7581,1,73,0.608
+R0156,Wagging Tails Rescue 156,shelter,Selangor,0.8858,1,77,0.813
+R0157,Rizal I. (Kuala Lumpur) #157,individual,Kuala Lumpur,0.4322,1,21,0.51
+R0158,Nadia S. (Selangor) #158,individual,Selangor,0.4144,0,26,0.41
+R0159,Jason W. (Melaka) #159,individual,Melaka,0.5817,0,51,0.524
+R0160,Nurul H. (Johor) #160,individual,Johor,0.4332,1,48,0.517
+R0161,Wei Jie (Pahang) #161,individual,Pahang,0.5032,0,13,0.622
+R0162,Aisyah R. (Pahang) #162,individual,Pahang,0.6406,1,56,0.679
+R0163,Kavitha S. (Pahang) #163,individual,Pahang,0.6043,1,78,0.69
+R0164,Safe Paws TNR Group 164,shelter,Kuala Lumpur,0.9598,1,4,0.801
+R0165,Mei Ling (Selangor) #165,individual,Selangor,0.9181,0,62,0.767
+R0166,Hafiz A. (Kedah) #166,individual,Kedah,0.6702,1,80,0.665
+R0167,Second Chance Care Collective 167,shelter,Pulau Pinang,0.7205,1,8,0.759
+R0168,Little Whiskers Rescue 168,shelter,Kedah,0.8901,1,65,0.778
+R0169,Hope Haven Shelter 169,shelter,Johor,0.5616,1,31,0.641
+R0170,Amir K. (Pulau Pinang) #170,individual,Pulau Pinang,0.7435,1,44,0.735
+R0171,Joanne L. (Sabah) #171,individual,Sabah,0.8481,1,27,0.883
+R0172,Zulhelmi (Pahang) #172,individual,Pahang,0.6335,1,98,0.616
+R0173,Sharon O. (Kuala Lumpur) #173,individual,Kuala Lumpur,0.4767,0,30,0.556
+R0174,Kind Paws Rescue 174,shelter,Selangor,0.8424,1,24,0.742
+R0175,Arun P. (Johor) #175,individual,Johor,0.8716,1,88,0.862
+R0176,Hui Min (Johor) #176,individual,Johor,0.7675,0,54,0.696
+R0177,Catnip Corner Foster Circle 177,shelter,Selangor,0.6371,1,21,0.693
+R0178,Homeward Bound Animal Aid 178,shelter,Johor,0.5878,1,37,0.556
+R0179,Jason W. (Sabah) #179,individual,Sabah,0.5084,1,40,0.573
+R0180,Nurul H. (Terengganu) #180,individual,Terengganu,0.4595,1,45,0.514
+R0181,Wei Jie (Perak) #181,individual,Perak,0.7223,1,48,0.779
+R0182,Aisyah R. (Johor) #182,individual,Johor,0.8755,1,18,0.827
+R0183,Kavitha S. (Johor) #183,individual,Johor,0.7499,1,53,0.785
+R0184,Faizal M. (Selangor) #184,individual,Selangor,0.7935,1,10,0.768
+R0185,Mei Ling (Sarawak) #185,individual,Sarawak,0.5365,0,45,0.599
+R0186,Hafiz A. (Kuala Lumpur) #186,individual,Kuala Lumpur,0.7678,0,59,0.773
+R0187,Siti Z. (Negeri Sembilan) #187,individual,Negeri Sembilan,0.5713,1,26,0.619
+R0188,Daniel T. (Kuala Lumpur) #188,individual,Kuala Lumpur,0.5747,1,13,0.649
+R0189,Priya N. (Kedah) #189,individual,Kedah,0.5835,1,83,0.586
+R0190,Amir K. (Kedah) #190,individual,Kedah,0.6754,1,19,0.727
+R0191,Good Boy Guild Care Collective 191,shelter,Sarawak,0.5707,0,21,0.522
+R0192,Zulhelmi (Pulau Pinang) #192,individual,Pulau Pinang,0.5453,1,21,0.554
+R0193,Sharon O. (Selangor) #193,individual,Selangor,0.8351,1,6,0.662
+R0194,Safe Paws TNR Group 194,shelter,Melaka,0.8208,1,20,0.749
+R0195,Arun P. (Sabah) #195,individual,Sabah,0.2877,1,36,0.383
+R0196,Hui Min (Selangor) #196,individual,Selangor,0.4738,1,34,0.598
+R0197,Rizal I. (Pulau Pinang) #197,individual,Pulau Pinang,0.6884,1,8,0.646
+R0198,Little Whiskers Rescue 198,shelter,Melaka,0.4782,1,13,0.444
+R0199,Hope Haven Shelter 199,shelter,Selangor,0.8288,1,22,0.692
+R0200,Nurul H. (Pahang) #200,individual,Pahang,0.4886,0,59,0.538
+R0201,Wagging Tails Foster Circle 201,shelter,Selangor,0.7003,1,72,0.718
+R0202,Aisyah R. (Perak) #202,individual,Perak,0.4928,1,40,0.538
+R0203,Kavitha S. (Selangor) #203,individual,Selangor,0.6366,0,21,0.582
+R0204,Kind Paws Rescue 204,shelter,Sarawak,0.8097,1,38,0.746
+R0205,Mei Ling (Kuala Lumpur) #205,individual,Kuala Lumpur,0.7399,0,35,0.685
+R0206,Good Boy Guild TNR Group 206,shelter,Kuala Lumpur,0.98,1,29,0.937
+R0207,Siti Z. (Johor) #207,individual,Johor,0.6398,1,22,0.564
+R0208,Homeward Bound Animal Aid 208,shelter,Negeri Sembilan,0.5498,1,39,0.498
+R0209,Priya N. (Pulau Pinang) #209,individual,Pulau Pinang,0.6857,0,35,0.75
+R0210,Paws & Hearts Rescue 210,shelter,Perlis,0.7748,1,47,0.756
+R0211,Joanne L. (Selangor) #211,individual,Selangor,0.384,1,17,0.446
+R0212,Zulhelmi (Melaka) #212,individual,Melaka,0.6024,1,31,0.624
+R0213,Sharon O. (Melaka) #213,individual,Melaka,0.4181,1,30,0.498
+R0214,Hope Haven Animal Aid 214,shelter,Selangor,0.7119,1,37,0.735
+R0215,Bright Paws Care Collective 215,shelter,Pahang,0.5157,1,83,0.653
+R0216,Hui Min (Negeri Sembilan) #216,individual,Negeri Sembilan,0.4355,1,36,0.537
+R0217,Rizal I. (Kuala Lumpur) #217,individual,Kuala Lumpur,0.4775,1,120,0.606
+R0218,Nadia S. (Sabah) #218,individual,Sabah,0.3425,0,78,0.421
+R0219,Jason W. (Pahang) #219,individual,Pahang,0.6673,1,104,0.693
+R0220,Nurul H. (Perak) #220,individual,Perak,0.6998,0,16,0.687
+R0221,Good Boy Guild Care Collective 221,shelter,Sabah,0.7111,1,18,0.651
+R0222,Aisyah R. (Kuala Lumpur) #222,individual,Kuala Lumpur,0.6212,1,36,0.61
+R0223,Kavitha S. (Perak) #223,individual,Perak,0.9075,1,69,0.853
+R0224,Safe Paws TNR Group 224,shelter,Selangor,0.8806,1,81,0.725
+R0225,Mei Ling (Pulau Pinang) #225,individual,Pulau Pinang,0.7876,1,23,0.709
+R0226,Tabby Tales Animal Aid 226,shelter,Selangor,0.49,1,84,0.561
+R0227,Second Chance Care Collective 227,shelter,Perak,0.6856,1,15,0.603
+R0228,Daniel T. (Johor) #228,individual,Johor,0.8544,1,35,0.839
+R0229,Priya N. (Kelantan) #229,individual,Kelantan,0.4564,1,31,0.5
+R0230,Amir K. (Putrajaya) #230,individual,Putrajaya,0.6725,1,64,0.739
+R0231,Joanne L. (Kedah) #231,individual,Kedah,0.7664,0,76,0.677
+R0232,Zulhelmi (Selangor) #232,individual,Selangor,0.4454,1,24,0.498
+R0233,Sharon O. (Pulau Pinang) #233,individual,Pulau Pinang,0.6754,1,27,0.582
+R0234,Farah D. (Perak) #234,individual,Perak,0.5659,0,10,0.639
+R0235,Riverside Rescue Shelter 235,shelter,Melaka,0.9316,0,25,0.821
+R0236,Hui Min (Perak) #236,individual,Perak,0.7652,1,30,0.771
+R0237,Catnip Corner Foster Circle 237,shelter,Kuala Lumpur,0.6776,1,24,0.641
+R0238,Nadia S. (Johor) #238,individual,Johor,0.745,1,39,0.727
+R0239,Safe Paws Care Collective 239,shelter,Selangor,0.6924,1,35,0.674
+R0240,Nurul H. (Pulau Pinang) #240,individual,Pulau Pinang,0.452,0,13,0.578
+R0241,Tabby Tales Shelter 241,shelter,Johor,0.5019,1,40,0.581
+R0242,Aisyah R. (Sarawak) #242,individual,Sarawak,0.5591,1,63,0.569
+R0243,Kavitha S. (Kedah) #243,individual,Kedah,0.7059,1,35,0.738
+R0244,Faizal M. (Selangor) #244,individual,Selangor,0.3755,1,33,0.44
+R0245,Mei Ling (Selangor) #245,individual,Selangor,0.7632,1,25,0.698
+R0246,Hafiz A. (Kedah) #246,individual,Kedah,0.4675,1,34,0.573
+R0247,Meow Mission Shelter 247,shelter,Johor,0.7875,1,44,0.612
+R0248,Daniel T. (Selangor) #248,individual,Selangor,0.5251,0,21,0.622
+R0249,Priya N. (Selangor) #249,individual,Selangor,0.2831,1,98,0.386
+R0250,Riverside Rescue Animal Aid 250,shelter,Selangor,0.8959,1,58,0.903
+R0251,Joanne L. (Pulau Pinang) #251,individual,Pulau Pinang,0.5146,0,29,0.565
+R0252,Zulhelmi (Negeri Sembilan) #252,individual,Negeri Sembilan,0.8516,1,40,0.785
+R0253,Sharon O. (Negeri Sembilan) #253,individual,Negeri Sembilan,0.455,0,47,0.55
+R0254,Safe Paws TNR Group 254,shelter,Sarawak,0.7008,1,33,0.736
+R0255,Paws & Hearts Foster Circle 255,shelter,Selangor,0.8334,1,27,0.739
+R0256,Hui Min (Sabah) #256,individual,Sabah,0.5804,1,26,0.633
+R0257,Rizal I. (Selangor) #257,individual,Selangor,0.6701,1,16,0.664
+R0258,Nadia S. (Kuala Lumpur) #258,individual,Kuala Lumpur,0.5672,1,24,0.545
+R0259,Hope Haven Shelter 259,shelter,Selangor,0.5492,0,48,0.609
+R0260,Nurul H. (Kelantan) #260,individual,Kelantan,0.454,1,59,0.453
+R0261,Wei Jie (Johor) #261,individual,Johor,0.4641,1,50,0.601
+R0262,Aisyah R. (Johor) #262,individual,Johor,0.5841,1,26,0.56
+R0263,Kavitha S. (Perak) #263,individual,Perak,0.7927,1,41,0.725
+R0264,Kind Paws Rescue 264,shelter,Sarawak,0.5975,1,50,0.646
+R0265,Mei Ling (Perak) #265,individual,Perak,0.3532,1,38,0.526
+R0266,Good Boy Guild TNR Group 266,shelter,Selangor,0.8631,1,39,0.721
+R0267,Catnip Corner Foster Circle 267,shelter,Perak,0.496,1,20,0.492
+R0268,Daniel T. (Putrajaya) #268,individual,Putrajaya,0.7713,1,45,0.735
+R0269,Safe Paws Care Collective 269,shelter,Negeri Sembilan,0.6265,1,14,0.639
+R0270,Amir K. (Kelantan) #270,individual,Kelantan,0.666,0,49,0.666
+R0271,Joanne L. (Perak) #271,individual,Perak,0.7221,1,28,0.639
+R0272,Second Chance TNR Group 272,shelter,Kuala Lumpur,0.6894,1,132,0.742
+R0273,Sharon O. (Selangor) #273,individual,Selangor,0.6479,0,19,0.645
+R0274,Farah D. (Sarawak) #274,individual,Sarawak,0.6356,1,66,0.605
+R0275,Arun P. (Putrajaya) #275,individual,Putrajaya,0.6991,1,16,0.706
+R0276,Hui Min (Kuala Lumpur) #276,individual,Kuala Lumpur,0.3982,1,65,0.449
+R0277,Rizal I. (Selangor) #277,individual,Selangor,0.5031,1,15,0.529
+R0278,Nadia S. (Pulau Pinang) #278,individual,Pulau Pinang,0.9281,1,65,0.854
+R0279,Jason W. (Selangor) #279,individual,Selangor,0.7244,1,29,0.645
+R0280,Nurul H. (Kuala Lumpur) #280,individual,Kuala Lumpur,0.8222,1,28,0.867
+R0281,Good Boy Guild Care Collective 281,shelter,Perak,0.8785,1,51,0.767
+R0282,Catnip Corner Rescue 282,shelter,Pulau Pinang,0.6789,1,30,0.558
+R0283,Kavitha S. (Melaka) #283,individual,Melaka,0.8709,1,39,0.784
+R0284,Faizal M. (Johor) #284,individual,Johor,0.3559,1,20,0.37
+R0285,Mei Ling (Perak) #285,individual,Perak,0.6805,0,37,0.591
+R0286,Tabby Tales Animal Aid 286,shelter,Selangor,0.7724,1,47,0.719
+R0287,Siti Z. (Johor) #287,individual,Johor,0.8679,0,14,0.768
+R0288,Daniel T. (Negeri Sembilan) #288,individual,Negeri Sembilan,0.9001,1,22,0.863
+R0289,Priya N. (Johor) #289,individual,Johor,0.4158,1,19,0.494
+R0290,Amir K. (Kuala Lumpur) #290,individual,Kuala Lumpur,0.5557,1,32,0.643
+R0291,Joanne L. (Perak) #291,individual,Perak,0.687,1,20,0.735
+R0292,Zulhelmi (Putrajaya) #292,individual,Putrajaya,0.8318,1,57,0.793
+R0293,Sharon O. (Selangor) #293,individual,Selangor,0.7628,1,35,0.751
+R0294,Farah D. (Sabah) #294,individual,Sabah,0.6972,1,18,0.739
+R0295,Arun P. (Terengganu) #295,individual,Terengganu,0.5935,1,12,0.503
+R0296,Hui Min (Selangor) #296,individual,Selangor,0.6524,1,50,0.729
+R0297,Catnip Corner Foster Circle 297,shelter,Sabah,0.7754,1,40,0.769
+R0298,Nadia S. (Sabah) #298,individual,Sabah,0.8904,1,21,0.795
+R0299,Jason W. (Kuala Lumpur) #299,individual,Kuala Lumpur,0.4268,1,38,0.543
+R0300,Nurul H. (Perak) #300,individual,Perak,0.6075,0,57,0.527
+R0301,Tabby Tales Shelter 301,shelter,Perak,0.7907,1,9,0.72
+R0302,Aisyah R. (Sabah) #302,individual,Sabah,0.4372,1,29,0.379
+R0303,Kavitha S. (Johor) #303,individual,Johor,0.5573,0,97,0.597
+R0304,Hope Haven Animal Aid 304,shelter,Kuala Lumpur,0.6545,1,19,0.512
+R0305,Bright Paws Care Collective 305,shelter,Negeri Sembilan,0.8757,1,20,0.737
+R0306,Wagging Tails Rescue 306,shelter,Sarawak,0.705,1,36,0.694
+R0307,Siti Z. (Kuala Lumpur) #307,individual,Kuala Lumpur,0.5771,0,57,0.626
+R0308,Sunshine Shelter TNR Group 308,shelter,Kuala Lumpur,0.7403,0,15,0.699
+R0309,Kind Paws Foster Circle 309,shelter,Kuala Lumpur,0.7624,1,8,0.784
+R0310,Amir K. (Kuala Lumpur) #310,individual,Kuala Lumpur,0.6029,1,40,0.637
+R0311,Joanne L. (Perak) #311,individual,Perak,0.5026,1,42,0.612
+R0312,Zulhelmi (Perak) #312,individual,Perak,0.8702,1,18,0.871
+R0313,Homeward Bound Shelter 313,shelter,Kelantan,0.6365,1,25,0.661
+R0314,Farah D. (Melaka) #314,individual,Melaka,0.6945,1,35,0.72
+R0315,Arun P. (Negeri Sembilan) #315,individual,Negeri Sembilan,0.8017,1,53,0.757
+R0316,Hui Min (Sarawak) #316,individual,Sarawak,0.6826,1,29,0.709
+R0317,Rizal I. (Johor) #317,individual,Johor,0.7248,1,42,0.72
+R0318,Nadia S. (Sabah) #318,individual,Sabah,0.6419,1,31,0.669
+R0319,Jason W. (Pulau Pinang) #319,individual,Pulau Pinang,0.6365,1,75,0.578
+R0320,Nurul H. (Pulau Pinang) #320,individual,Pulau Pinang,0.4351,0,70,0.396
+R0321,Wei Jie (Pulau Pinang) #321,individual,Pulau Pinang,0.565,1,68,0.61
+R0322,Aisyah R. (Melaka) #322,individual,Melaka,0.5687,0,34,0.463
+R0323,Sunshine Shelter Care Collective 323,shelter,Negeri Sembilan,0.6503,1,38,0.68
+R0324,Faizal M. (Sabah) #324,individual,Sabah,0.616,1,13,0.622
+R0325,Mei Ling (Sarawak) #325,individual,Sarawak,0.5631,1,24,0.539
+R0326,Hafiz A. (Sabah) #326,individual,Sabah,0.4134,0,24,0.501
+R0327,Siti Z. (Sabah) #327,individual,Sabah,0.2999,1,59,0.436
+R0328,Daniel T. (Sabah) #328,individual,Sabah,0.73,1,117,0.653
+R0329,Priya N. (Pulau Pinang) #329,individual,Pulau Pinang,0.5708,1,20,0.655
+R0330,Amir K. (Sarawak) #330,individual,Sarawak,0.5115,1,49,0.514
+R0331,Tabby Tales Shelter 331,shelter,Kedah,0.5906,1,39,0.636
+R0332,Zulhelmi (Johor) #332,individual,Johor,0.7209,1,3,0.711
+R0333,Sharon O. (Perak) #333,individual,Perak,0.5156,0,37,0.549
+R0334,Farah D. (Sabah) #334,individual,Sabah,0.5668,1,63,0.505
+R0335,Arun P. (Selangor) #335,individual,Selangor,0.6711,1,46,0.623
+R0336,Hui Min (Kuala Lumpur) #336,individual,Kuala Lumpur,0.7622,1,67,0.753
+R0337,Rizal I. (Sarawak) #337,individual,Sarawak,0.6798,1,10,0.773
+R0338,Nadia S. (Pulau Pinang) #338,individual,Pulau Pinang,0.3791,1,72,0.467
+R0339,Jason W. (Kedah) #339,individual,Kedah,0.4812,1,56,0.539
+R0340,Riverside Rescue Animal Aid 340,shelter,Pahang,0.4503,1,39,0.487
+R0341,Wei Jie (Melaka) #341,individual,Melaka,0.8267,1,71,0.742
+R0342,Aisyah R. (Perak) #342,individual,Perak,0.8512,0,30,0.626
+R0343,Homeward Bound Shelter 343,shelter,Pulau Pinang,0.7099,1,34,0.716
+R0344,Faizal M. (Selangor) #344,individual,Selangor,0.8279,1,11,0.755
+R0345,Mei Ling (Selangor) #345,individual,Selangor,0.66,0,44,0.577
+R0346,Hafiz A. (Selangor) #346,individual,Selangor,0.7142,1,63,0.791
+R0347,Siti Z. (Johor) #347,individual,Johor,0.5614,1,94,0.633
+R0348,Little Whiskers Rescue 348,shelter,Perak,0.7097,1,46,0.548
+R0349,Priya N. (Kedah) #349,individual,Kedah,0.7156,1,119,0.7
+R0350,Amir K. (Selangor) #350,individual,Selangor,0.6348,0,17,0.671
+R0351,Joanne L. (Selangor) #351,individual,Selangor,0.406,1,57,0.53
+R0352,Zulhelmi (Perak) #352,individual,Perak,0.6949,1,44,0.682
+R0353,Sharon O. (Sarawak) #353,individual,Sarawak,0.6702,1,83,0.714
+R0354,Farah D. (Johor) #354,individual,Johor,0.788,1,40,0.735
+R0355,Arun P. (Perak) #355,individual,Perak,0.4658,1,55,0.402
+R0356,Hui Min (Selangor) #356,individual,Selangor,0.5724,1,24,0.524
+R0357,Rizal I. (Terengganu) #357,individual,Terengganu,0.4145,0,48,0.469
+R0358,Nadia S. (Selangor) #358,individual,Selangor,0.5126,1,33,0.602
+R0359,Safe Paws Care Collective 359,shelter,Pahang,0.9177,1,27,0.843
+R0360,Paws & Hearts Rescue 360,shelter,Kedah,0.9044,1,33,0.828
+R0361,Wei Jie (Pahang) #361,individual,Pahang,0.3252,1,36,0.433
+R0362,Aisyah R. (Negeri Sembilan) #362,individual,Negeri Sembilan,0.4061,0,17,0.449
+R0363,Kavitha S. (Perak) #363,individual,Perak,0.6673,1,44,0.737
+R0364,Faizal M. (Johor) #364,individual,Johor,0.7118,1,48,0.689
+R0365,Mei Ling (Negeri Sembilan) #365,individual,Negeri Sembilan,0.4205,1,49,0.44
+R0366,Hafiz A. (Selangor) #366,individual,Selangor,0.5368,1,125,0.487
+R0367,Siti Z. (Selangor) #367,individual,Selangor,0.8155,1,38,0.69
+R0368,Sunshine Shelter TNR Group 368,shelter,Perak,0.6937,1,53,0.725
+R0369,Priya N. (Pulau Pinang) #369,individual,Pulau Pinang,0.5325,1,41,0.552
+R0370,Amir K. (Selangor) #370,individual,Selangor,0.8164,1,51,0.772
+R0371,Joanne L. (Pulau Pinang) #371,individual,Pulau Pinang,0.5118,1,42,0.613
+R0372,Zulhelmi (Johor) #372,individual,Johor,0.59,0,54,0.698
+R0373,Sharon O. (Selangor) #373,individual,Selangor,0.3892,0,9,0.546
+R0374,Farah D. (Sabah) #374,individual,Sabah,0.6239,1,36,0.548
+R0375,Paws & Hearts Foster Circle 375,shelter,Kuala Lumpur,0.8411,0,36,0.784
+R0376,Hui Min (Selangor) #376,individual,Selangor,0.8983,1,29,0.894
+R0377,Rizal I. (Selangor) #377,individual,Selangor,0.7027,0,60,0.761
+R0378,Little Whiskers Rescue 378,shelter,Sarawak,0.5949,1,35,0.585
+R0379,Jason W. (Sarawak) #379,individual,Sarawak,0.4836,0,50,0.463
+R0380,Nurul H. (Johor) #380,individual,Johor,0.4047,1,15,0.468
+R0381,Wagging Tails Foster Circle 381,shelter,Negeri Sembilan,0.8723,1,13,0.892
+R0382,Meow Mission Animal Aid 382,shelter,Selangor,0.6776,1,23,0.612
+R0383,Kavitha S. (Negeri Sembilan) #383,individual,Negeri Sembilan,0.6077,1,9,0.571
+R0384,Faizal M. (Selangor) #384,individual,Selangor,0.7338,1,49,0.736
+R0385,Mei Ling (Selangor) #385,individual,Selangor,0.413,0,47,0.506
+R0386,Good Boy Guild TNR Group 386,shelter,Johor,0.5373,1,23,0.516
+R0387,Catnip Corner Foster Circle 387,shelter,Perak,0.6049,1,21,0.665
+R0388,Homeward Bound Animal Aid 388,shelter,Selangor,0.7134,1,37,0.649
+R0389,Priya N. (Sabah) #389,individual,Sabah,0.6514,1,27,0.675
+R0390,Amir K. (Johor) #390,individual,Johor,0.5217,1,10,0.533
+R0391,Tabby Tales Shelter 391,shelter,Perak,0.8347,1,54,0.674
+R0392,Second Chance TNR Group 392,shelter,Johor,0.6473,1,16,0.714
+R0393,Sharon O. (Selangor) #393,individual,Selangor,0.7926,1,34,0.788
+R0394,Farah D. (Johor) #394,individual,Johor,0.7832,1,24,0.721
+R0395,Bright Paws Care Collective 395,shelter,Selangor,0.5755,1,31,0.619
+R0396,Hui Min (Negeri Sembilan) #396,individual,Negeri Sembilan,0.723,0,38,0.751
+R0397,Meow Mission Shelter 397,shelter,Pahang,0.7932,1,26,0.762
+R0398,Sunshine Shelter TNR Group 398,shelter,Kuala Lumpur,0.8717,1,34,0.765
+R0399,Jason W. (Negeri Sembilan) #399,individual,Negeri Sembilan,0.6277,0,15,0.687
+R0400,Nurul H. (Kuala Lumpur) #400,individual,Kuala Lumpur,0.7012,1,82,0.694
+R0401,Good Boy Guild Care Collective 401,shelter,Kuala Lumpur,0.435,1,55,0.524
+R0402,Catnip Corner Rescue 402,shelter,Selangor,0.98,1,34,0.925
+R0403,Homeward Bound Shelter 403,shelter,Sabah,0.4542,0,50,0.502
+R0404,Faizal M. (Johor) #404,individual,Johor,0.5734,0,40,0.685
+R0405,Mei Ling (Pulau Pinang) #405,individual,Pulau Pinang,0.6276,1,72,0.606
+R0406,Hafiz A. (Selangor) #406,individual,Selangor,0.9062,1,15,0.795
+R0407,Siti Z. (Selangor) #407,individual,Selangor,0.6472,1,18,0.729
+R0408,Daniel T. (Pulau Pinang) #408,individual,Pulau Pinang,0.601,1,12,0.695
+R0409,Priya N. (Melaka) #409,individual,Melaka,0.6226,1,34,0.584
+R0410,Bright Paws TNR Group 410,shelter,Pulau Pinang,0.6396,1,18,0.647
+R0411,Joanne L. (Kedah) #411,individual,Kedah,0.6489,1,63,0.686
+R0412,Zulhelmi (Kelantan) #412,individual,Kelantan,0.5121,1,35,0.584
+R0413,Sharon O. (Pulau Pinang) #413,individual,Pulau Pinang,0.5114,1,27,0.525
+R0414,Farah D. (Kuala Lumpur) #414,individual,Kuala Lumpur,0.8911,1,62,0.908
+R0415,Arun P. (Kuala Lumpur) #415,individual,Kuala Lumpur,0.6057,1,67,0.698
+R0416,Hui Min (Johor) #416,individual,Johor,0.4831,0,21,0.55
+R0417,Rizal I. (Perak) #417,individual,Perak,0.6417,0,43,0.608
+R0418,Nadia S. (Sabah) #418,individual,Sabah,0.5769,0,19,0.667
+R0419,Jason W. (Selangor) #419,individual,Selangor,0.6607,1,13,0.756
+R0420,Nurul H. (Kuala Lumpur) #420,individual,Kuala Lumpur,0.6451,1,137,0.582
+R0421,Wei Jie (Selangor) #421,individual,Selangor,0.605,1,37,0.626
+R0422,Second Chance TNR Group 422,shelter,Sabah,0.7017,1,49,0.693
+R0423,Little Whiskers Foster Circle 423,shelter,Pulau Pinang,0.5661,1,21,0.683
+R0424,Faizal M. (Kuala Lumpur) #424,individual,Kuala Lumpur,0.7093,1,6,0.684
+R0425,Mei Ling (Selangor) #425,individual,Selangor,0.7432,1,55,0.677
+R0426,Hafiz A. (Melaka) #426,individual,Melaka,0.6239,0,48,0.592
+R0427,Siti Z. (Kelantan) #427,individual,Kelantan,0.5018,1,91,0.566
+R0428,Daniel T. (Kuala Lumpur) #428,individual,Kuala Lumpur,0.3187,1,32,0.465
+R0429,Priya N. (Pulau Pinang) #429,individual,Pulau Pinang,0.7198,1,36,0.758
+R0430,Amir K. (Negeri Sembilan) #430,individual,Negeri Sembilan,0.5749,0,38,0.672
+R0431,Joanne L. (Negeri Sembilan) #431,individual,Negeri Sembilan,0.4516,0,45,0.55
+R0432,Zulhelmi (Selangor) #432,individual,Selangor,0.5187,1,33,0.601
+R0433,Sharon O. (Kuala Lumpur) #433,individual,Kuala Lumpur,0.6121,0,45,0.628
+R0434,Safe Paws TNR Group 434,shelter,Terengganu,0.8746,1,74,0.783
+R0435,Arun P. (Pulau Pinang) #435,individual,Pulau Pinang,0.3429,0,24,0.423
+R0436,Hui Min (Negeri Sembilan) #436,individual,Negeri Sembilan,0.2927,1,17,0.442
+R0437,Second Chance Care Collective 437,shelter,Pulau Pinang,0.4649,1,19,0.43
+R0438,Nadia S. (Kedah) #438,individual,Kedah,0.4814,1,62,0.614
+R0439,Jason W. (Kuala Lumpur) #439,individual,Kuala Lumpur,0.4041,1,30,0.434
+R0440,Nurul H. (Negeri Sembilan) #440,individual,Negeri Sembilan,0.6543,0,74,0.718
+R0441,Wei Jie (Selangor) #441,individual,Selangor,0.6522,1,34,0.732
+R0442,Aisyah R. (Selangor) #442,individual,Selangor,0.5689,0,64,0.556
+R0443,Sunshine Shelter Care Collective 443,shelter,Melaka,0.8003,1,45,0.737
+R0444,Faizal M. (Pulau Pinang) #444,individual,Pulau Pinang,0.6151,1,52,0.699
+R0445,Riverside Rescue Shelter 445,shelter,Kedah,0.98,1,45,0.787
+R0446,Hafiz A. (Negeri Sembilan) #446,individual,Negeri Sembilan,0.5113,1,45,0.586
+R0447,Catnip Corner Foster Circle 447,shelter,Kuala Lumpur,0.7399,1,80,0.614
+R0448,Homeward Bound Animal Aid 448,shelter,Melaka,0.8175,1,4,0.854
+R0449,Safe Paws Care Collective 449,shelter,Selangor,0.7904,1,34,0.651
+R0450,Paws & Hearts Rescue 450,shelter,Selangor,0.3799,1,14,0.514
+R0451,Tabby Tales Shelter 451,shelter,Pulau Pinang,0.4549,1,36,0.447
+R0452,Second Chance TNR Group 452,shelter,Selangor,0.4978,1,76,0.519
+R0453,Sharon O. (Kuala Lumpur) #453,individual,Kuala Lumpur,0.4025,0,29,0.439
+R0454,Farah D. (Perlis) #454,individual,Perlis,0.4263,1,34,0.532
+R0455,Arun P. (Selangor) #455,individual,Selangor,0.9115,1,69,0.845
+R0456,Wagging Tails Rescue 456,shelter,Kuala Lumpur,0.8481,1,11,0.837
+R0457,Meow Mission Shelter 457,shelter,Selangor,0.7228,1,31,0.725
+R0458,Nadia S. (Pulau Pinang) #458,individual,Pulau Pinang,0.4768,1,52,0.598
+R0459,Jason W. (Selangor) #459,individual,Selangor,0.5967,1,102,0.647
+R0460,Riverside Rescue Animal Aid 460,shelter,Selangor,0.7851,1,34,0.738
+R0461,Good Boy Guild Care Collective 461,shelter,Pulau Pinang,0.7275,1,42,0.646
+R0462,Catnip Corner Rescue 462,shelter,Selangor,0.8605,0,65,0.775
+R0463,Kavitha S. (Kuala Lumpur) #463,individual,Kuala Lumpur,0.5482,1,62,0.531
+R0464,Faizal M. (Negeri Sembilan) #464,individual,Negeri Sembilan,0.4769,0,52,0.568
+R0465,Paws & Hearts Foster Circle 465,shelter,Selangor,0.3518,1,42,0.449
+R0466,Hafiz A. (Sabah) #466,individual,Sabah,0.4565,1,10,0.552
+R0467,Siti Z. (Pulau Pinang) #467,individual,Pulau Pinang,0.393,1,46,0.483
+R0468,Daniel T. (Johor) #468,individual,Johor,0.9009,1,42,0.803
+R0469,Priya N. (Kedah) #469,individual,Kedah,0.6342,1,41,0.593
+R0470,Amir K. (Kedah) #470,individual,Kedah,0.4577,1,54,0.559
+R0471,Wagging Tails Foster Circle 471,shelter,Johor,0.7764,1,31,0.791
+R0472,Meow Mission Animal Aid 472,shelter,Selangor,0.7305,1,42,0.691
+R0473,Sunshine Shelter Care Collective 473,shelter,Johor,0.7889,1,30,0.705
+R0474,Farah D. (Selangor) #474,individual,Selangor,0.7099,0,29,0.725
+R0475,Arun P. (Selangor) #475,individual,Selangor,0.7423,0,7,0.765
+R0476,Hui Min (Negeri Sembilan) #476,individual,Negeri Sembilan,0.727,1,65,0.78
+R0477,Catnip Corner Foster Circle 477,shelter,Sarawak,0.5118,1,36,0.427
+R0478,Nadia S. (Selangor) #478,individual,Selangor,0.3568,0,52,0.461
+R0479,Jason W. (Pahang) #479,individual,Pahang,0.6898,0,31,0.612
+R0480,Nurul H. (Sabah) #480,individual,Sabah,0.5123,1,36,0.638
+R0481,Tabby Tales Shelter 481,shelter,Perak,0.6119,1,61,0.604
+R0482,Aisyah R. (Selangor) #482,individual,Selangor,0.7046,1,37,0.533
+R0483,Kavitha S. (Kedah) #483,individual,Kedah,0.7186,0,44,0.631
+R0484,Faizal M. (Kedah) #484,individual,Kedah,0.5318,1,19,0.576
+R0485,Bright Paws Care Collective 485,shelter,Selangor,0.5281,1,20,0.612
+R0486,Hafiz A. (Pulau Pinang) #486,individual,Pulau Pinang,0.654,1,68,0.609
+R0487,Siti Z. (Selangor) #487,individual,Selangor,0.804,1,14,0.842
+R0488,Daniel T. (Kuala Lumpur) #488,individual,Kuala Lumpur,0.7581,1,26,0.739
+R0489,Kind Paws Foster Circle 489,shelter,Kedah,0.758,1,76,0.674
+R0490,Amir K. (Sabah) #490,individual,Sabah,0.7873,0,18,0.67
+R0491,Joanne L. (Johor) #491,individual,Johor,0.7329,1,60,0.778
+R0492,Catnip Corner Rescue 492,shelter,Perak,0.5554,1,31,0.492
+R0493,Homeward Bound Shelter 493,shelter,Kuala Lumpur,0.8672,1,28,0.802
+R0494,Farah D. (Selangor) #494,individual,Selangor,0.4993,0,23,0.505
+R0495,Arun P. (Sabah) #495,individual,Sabah,0.8613,1,34,0.831
+R0496,Hui Min (Pahang) #496,individual,Pahang,0.8307,0,84,0.763
+R0497,Rizal I. (Pulau Pinang) #497,individual,Pulau Pinang,0.815,1,60,0.807
+R0498,Nadia S. (Kuala Lumpur) #498,individual,Kuala Lumpur,0.9009,0,52,0.836
+R0499,Jason W. (Sarawak) #499,individual,Sarawak,0.6042,1,38,0.625
+R0500,Nurul H. (Sabah) #500,individual,Sabah,0.6117,1,43,0.55
+R0501,Wei Jie (Negeri Sembilan) #501,individual,Negeri Sembilan,0.7066,1,36,0.637
+R0502,Aisyah R. (Selangor) #502,individual,Selangor,0.7634,0,6,0.798
+R0503,Kavitha S. (Selangor) #503,individual,Selangor,0.6633,1,58,0.577
+R0504,Faizal M. (Selangor) #504,individual,Selangor,0.565,1,78,0.652
+R0505,Mei Ling (Kuala Lumpur) #505,individual,Kuala Lumpur,0.7738,1,99,0.739
+R0506,Good Boy Guild TNR Group 506,shelter,Perak,0.7979,1,30,0.817
+R0507,Siti Z. (Selangor) #507,individual,Selangor,0.6244,1,38,0.597
+R0508,Daniel T. (Johor) #508,individual,Johor,0.6974,0,18,0.726
+R0509,Safe Paws Care Collective 509,shelter,Putrajaya,0.6856,1,41,0.684
+R0510,Amir K. (Pulau Pinang) #510,individual,Pulau Pinang,0.4442,1,42,0.545
+R0511,Joanne L. (Pulau Pinang) #511,individual,Pulau Pinang,0.5342,1,22,0.508
+R0512,Zulhelmi (Kelantan) #512,individual,Kelantan,0.7823,1,55,0.656
+R0513,Sharon O. (Selangor) #513,individual,Selangor,0.3228,1,88,0.317
+R0514,Farah D. (Kuala Lumpur) #514,individual,Kuala Lumpur,0.6739,0,40,0.709
+R0515,Arun P. (Negeri Sembilan) #515,individual,Negeri Sembilan,0.2388,0,14,0.346
+R0516,Wagging Tails Rescue 516,shelter,Perak,0.7892,1,19,0.841
+R0517,Rizal I. (Melaka) #517,individual,Melaka,0.5838,1,43,0.609
+R0518,Nadia S. (Melaka) #518,individual,Melaka,0.4907,1,14,0.432
+R0519,Jason W. (Negeri Sembilan) #519,individual,Negeri Sembilan,0.8202,1,34,0.806
+R0520,Nurul H. (Sabah) #520,individual,Sabah,0.5819,1,66,0.692
+R0521,Wei Jie (Perak) #521,individual,Perak,0.738,1,22,0.78
+R0522,Aisyah R. (Selangor) #522,individual,Selangor,0.666,1,76,0.679
+R0523,Kavitha S. (Selangor) #523,individual,Selangor,0.6687,0,54,0.662
+R0524,Faizal M. (Kuala Lumpur) #524,individual,Kuala Lumpur,0.6948,1,36,0.691
+R0525,Mei Ling (Selangor) #525,individual,Selangor,0.5991,0,37,0.625
+R0526,Hafiz A. (Selangor) #526,individual,Selangor,0.614,1,18,0.682
+R0527,Siti Z. (Sarawak) #527,individual,Sarawak,0.5181,0,37,0.478
+R0528,Daniel T. (Negeri Sembilan) #528,individual,Negeri Sembilan,0.6579,1,68,0.666
+R0529,Priya N. (Selangor) #529,individual,Selangor,0.7247,1,38,0.786
+R0530,Amir K. (Perak) #530,individual,Perak,0.5839,0,61,0.567
+R0531,Wagging Tails Foster Circle 531,shelter,Negeri Sembilan,0.6602,1,106,0.717
+R0532,Zulhelmi (Sabah) #532,individual,Sabah,0.6958,0,22,0.676
+R0533,Sunshine Shelter Care Collective 533,shelter,Sabah,0.5815,1,30,0.625
+R0534,Farah D. (Kuala Lumpur) #534,individual,Kuala Lumpur,0.5865,1,13,0.657
+R0535,Riverside Rescue Shelter 535,shelter,Melaka,0.9514,1,28,0.829
+R0536,Hui Min (Terengganu) #536,individual,Terengganu,0.8526,1,28,0.838
+R0537,Rizal I. (Selangor) #537,individual,Selangor,0.6024,1,50,0.691
+R0538,Nadia S. (Kuala Lumpur) #538,individual,Kuala Lumpur,0.7765,1,46,0.725
+R0539,Jason W. (Johor) #539,individual,Johor,0.8876,1,37,0.729
+R0540,Nurul H. (Sabah) #540,individual,Sabah,0.6272,1,51,0.606
+R0541,Tabby Tales Shelter 541,shelter,Selangor,0.5653,1,19,0.596
+R0542,Aisyah R. (Johor) #542,individual,Johor,0.8702,1,23,0.771
+R0543,Kavitha S. (Selangor) #543,individual,Selangor,0.7353,1,49,0.756
+R0544,Faizal M. (Selangor) #544,individual,Selangor,0.5127,1,51,0.511
+R0545,Bright Paws Care Collective 545,shelter,Sabah,0.6747,1,37,0.661
+R0546,Hafiz A. (Kuala Lumpur) #546,individual,Kuala Lumpur,0.8798,1,92,0.718
+R0547,Meow Mission Shelter 547,shelter,Perak,0.665,1,78,0.65
+R0548,Daniel T. (Kelantan) #548,individual,Kelantan,0.6611,1,53,0.616
+R0549,Priya N. (Sabah) #549,individual,Sabah,0.7006,1,21,0.756
+R0550,Amir K. (Terengganu) #550,individual,Terengganu,0.3725,1,69,0.299
+R0551,Joanne L. (Pulau Pinang) #551,individual,Pulau Pinang,0.5386,1,52,0.643
+R0552,Catnip Corner Rescue 552,shelter,Pahang,0.4893,1,81,0.602
+R0553,Sharon O. (Kuala Lumpur) #553,individual,Kuala Lumpur,0.8316,1,52,0.815
+R0554,Safe Paws TNR Group 554,shelter,Sabah,0.7867,1,11,0.827
+R0555,Arun P. (Negeri Sembilan) #555,individual,Negeri Sembilan,0.6807,1,73,0.747
+R0556,Hui Min (Johor) #556,individual,Johor,0.7981,1,53,0.723
+R0557,Rizal I. (Pulau Pinang) #557,individual,Pulau Pinang,0.8368,1,26,0.856
+R0558,Nadia S. (Kuala Lumpur) #558,individual,Kuala Lumpur,0.8397,1,42,0.858
+R0559,Jason W. (Melaka) #559,individual,Melaka,0.6825,1,107,0.649
+R0560,Nurul H. (Selangor) #560,individual,Selangor,0.929,1,43,0.844
+R0561,Wagging Tails Foster Circle 561,shelter,Selangor,0.8589,0,27,0.845
+R0562,Aisyah R. (Selangor) #562,individual,Selangor,0.53,1,122,0.567
+R0563,Kavitha S. (Sabah) #563,individual,Sabah,0.4426,0,67,0.515
+R0564,Faizal M. (Selangor) #564,individual,Selangor,0.599,1,48,0.652
+R0565,Mei Ling (Selangor) #565,individual,Selangor,0.6685,1,54,0.692
+R0566,Hafiz A. (Pulau Pinang) #566,individual,Pulau Pinang,0.4614,1,28,0.445
+R0567,Siti Z. (Pulau Pinang) #567,individual,Pulau Pinang,0.4896,1,9,0.504
+R0568,Homeward Bound Animal Aid 568,shelter,Selangor,0.4646,1,16,0.56
+R0569,Priya N. (Kedah) #569,individual,Kedah,0.3754,1,27,0.461
+R0570,Paws & Hearts Rescue 570,shelter,Selangor,0.5826,1,85,0.653
+R0571,Tabby Tales Shelter 571,shelter,Kuala Lumpur,0.7566,1,26,0.696
+R0572,Zulhelmi (Kelantan) #572,individual,Kelantan,0.8607,1,75,0.798
+R0573,Sharon O. (Kuala Lumpur) #573,individual,Kuala Lumpur,0.222,0,11,0.283
+R0574,Farah D. (Selangor) #574,individual,Selangor,0.6837,1,21,0.621
+R0575,Arun P. (Selangor) #575,individual,Selangor,0.3862,1,7,0.399
+R0576,Hui Min (Pulau Pinang) #576,individual,Pulau Pinang,0.3944,1,13,0.517
+R0577,Rizal I. (Melaka) #577,individual,Melaka,0.6439,1,19,0.651
+R0578,Nadia S. (Selangor) #578,individual,Selangor,0.7011,0,8,0.717
+R0579,Jason W. (Selangor) #579,individual,Selangor,0.3275,1,37,0.472
+R0580,Nurul H. (Selangor) #580,individual,Selangor,0.4735,1,40,0.511
+R0581,Good Boy Guild Care Collective 581,shelter,Melaka,0.7345,0,21,0.656
+R0582,Aisyah R. (Johor) #582,individual,Johor,0.8729,1,60,0.801
+R0583,Homeward Bound Shelter 583,shelter,Pahang,0.8997,1,81,0.884
+R0584,Faizal M. (Perak) #584,individual,Perak,0.9057,1,21,0.795
+R0585,Mei Ling (Perak) #585,individual,Perak,0.5215,1,23,0.576
+R0586,Hafiz A. (Kedah) #586,individual,Kedah,0.5881,1,46,0.64
+R0587,Siti Z. (Pulau Pinang) #587,individual,Pulau Pinang,0.5769,0,32,0.676
+R0588,Little Whiskers Rescue 588,shelter,Johor,0.6087,1,23,0.674
+R0589,Priya N. (Perak) #589,individual,Perak,0.5468,1,60,0.518
+R0590,Amir K. (Pulau Pinang) #590,individual,Pulau Pinang,0.5818,1,14,0.624
+R0591,Joanne L. (Kuala Lumpur) #591,individual,Kuala Lumpur,0.6738,1,22,0.674
+R0592,Meow Mission Animal Aid 592,shelter,Pulau Pinang,0.8117,1,70,0.756
+R0593,Sunshine Shelter Care Collective 593,shelter,Johor,0.8615,1,47,0.828
+R0594,Farah D. (Sarawak) #594,individual,Sarawak,0.5877,1,48,0.673
+R0595,Riverside Rescue Shelter 595,shelter,Perak,0.5261,1,25,0.607
+R0596,Hui Min (Selangor) #596,individual,Selangor,0.6084,1,6,0.698
+R0597,Rizal I. (Pulau Pinang) #597,individual,Pulau Pinang,0.6524,1,64,0.576
+R0598,Nadia S. (Kuala Lumpur) #598,individual,Kuala Lumpur,0.5354,1,72,0.566
+R0599,Safe Paws Care Collective 599,shelter,Johor,0.6779,1,47,0.71
+R0600,Nurul H. (Sarawak) #600,individual,Sarawak,0.4906,1,22,0.599
+R0601,Wei Jie (Putrajaya) #601,individual,Putrajaya,0.15,1,97,0.164
+R0602,Aisyah R. (Selangor) #602,individual,Selangor,0.6931,0,35,0.617
+R0603,Kavitha S. (Perak) #603,individual,Perak,0.5819,0,9,0.52
+R0604,Faizal M. (Pahang) #604,individual,Pahang,0.4512,1,17,0.492
+R0605,Mei Ling (Johor) #605,individual,Johor,0.3035,0,29,0.36
+R0606,Hafiz A. (Kuala Lumpur) #606,individual,Kuala Lumpur,0.6935,1,14,0.652
+R0607,Siti Z. (Sarawak) #607,individual,Sarawak,0.7286,1,44,0.767
+R0608,Daniel T. (Negeri Sembilan) #608,individual,Negeri Sembilan,0.4683,1,62,0.462
+R0609,Priya N. (Johor) #609,individual,Johor,0.4759,1,88,0.517
+R0610,Riverside Rescue Animal Aid 610,shelter,Pulau Pinang,0.462,1,61,0.512
+R0611,Joanne L. (Melaka) #611,individual,Melaka,0.5668,1,23,0.552
+R0612,Zulhelmi (Kedah) #612,individual,Kedah,0.657,0,34,0.68
+R0613,Sharon O. (Kuala Lumpur) #613,individual,Kuala Lumpur,0.6348,1,32,0.674
+R0614,Farah D. (Selangor) #614,individual,Selangor,0.6842,1,33,0.721
+R0615,Arun P. (Perak) #615,individual,Perak,0.8725,1,40,0.773
+R0616,Hui Min (Melaka) #616,individual,Melaka,0.635,1,42,0.713
+R0617,Rizal I. (Sarawak) #617,individual,Sarawak,0.5435,0,19,0.58
+R0618,Little Whiskers Rescue 618,shelter,Kuala Lumpur,0.4389,1,21,0.514
+R0619,Jason W. (Pulau Pinang) #619,individual,Pulau Pinang,0.6399,1,48,0.671
+R0620,Nurul H. (Selangor) #620,individual,Selangor,0.5969,1,56,0.677
+R0621,Wagging Tails Foster Circle 621,shelter,Selangor,0.567,1,37,0.575
+R0622,Meow Mission Animal Aid 622,shelter,Kuala Lumpur,0.724,1,73,0.718
+R0623,Kavitha S. (Labuan) #623,individual,Labuan,0.7333,1,16,0.764
+R0624,Kind Paws Rescue 624,shelter,Selangor,0.4943,1,32,0.582
+R0625,Riverside Rescue Shelter 625,shelter,Pulau Pinang,0.6242,1,41,0.693
+R0626,Hafiz A. (Pulau Pinang) #626,individual,Pulau Pinang,0.2499,0,81,0.435
+R0627,Siti Z. (Melaka) #627,individual,Melaka,0.3783,0,44,0.476
+R0628,Daniel T. (Selangor) #628,individual,Selangor,0.6691,0,12,0.721
+R0629,Priya N. (Selangor) #629,individual,Selangor,0.4735,0,25,0.545
+R0630,Amir K. (Selangor) #630,individual,Selangor,0.5798,1,56,0.562
+R0631,Tabby Tales Shelter 631,shelter,Kelantan,0.6831,1,81,0.698
+R0632,Zulhelmi (Pulau Pinang) #632,individual,Pulau Pinang,0.7531,1,103,0.762
+R0633,Little Whiskers Foster Circle 633,shelter,Selangor,0.8748,1,26,0.839
+R0634,Farah D. (Johor) #634,individual,Johor,0.3526,1,71,0.508
+R0635,Bright Paws Care Collective 635,shelter,Johor,0.8463,1,62,0.861
+R0636,Hui Min (Selangor) #636,individual,Selangor,0.7605,1,22,0.752
+R0637,Meow Mission Shelter 637,shelter,Selangor,0.7688,0,28,0.698
+R0638,Nadia S. (Pulau Pinang) #638,individual,Pulau Pinang,0.5601,1,32,0.638
+R0639,Jason W. (Negeri Sembilan) #639,individual,Negeri Sembilan,0.3336,1,13,0.447
+R0640,Nurul H. (Selangor) #640,individual,Selangor,0.7267,1,40,0.66
+R0641,Wei Jie (Selangor) #641,individual,Selangor,0.673,1,81,0.637
+R0642,Catnip Corner Rescue 642,shelter,Putrajaya,0.8278,1,108,0.737
+R0643,Kavitha S. (Selangor) #643,individual,Selangor,0.6922,1,16,0.757
+R0644,Safe Paws TNR Group 644,shelter,Sabah,0.8397,0,70,0.741
+R0645,Paws & Hearts Foster Circle 645,shelter,Perak,0.8745,1,66,0.79
+R0646,Hafiz A. (Selangor) #646,individual,Selangor,0.3241,1,58,0.503
+R0647,Second Chance Care Collective 647,shelter,Selangor,0.8554,1,20,0.786
+R0648,Little Whiskers Rescue 648,shelter,Melaka,0.6662,1,128,0.611
+R0649,Priya N. (Pahang) #649,individual,Pahang,0.4159,0,24,0.478
+R0650,Amir K. (Pahang) #650,individual,Pahang,0.4885,1,36,0.615
+R0651,Joanne L. (Sarawak) #651,individual,Sarawak,0.6255,1,58,0.586
+R0652,Zulhelmi (Sabah) #652,individual,Sabah,0.7734,1,33,0.665
+R0653,Sunshine Shelter Care Collective 653,shelter,Negeri Sembilan,0.4027,1,41,0.526
+R0654,Farah D. (Kuala Lumpur) #654,individual,Kuala Lumpur,0.7438,1,47,0.629
+R0655,Arun P. (Kuala Lumpur) #655,individual,Kuala Lumpur,0.6814,1,54,0.676
+R0656,Hui Min (Johor) #656,individual,Johor,0.7504,0,61,0.784
+R0657,Catnip Corner Foster Circle 657,shelter,Johor,0.8918,1,25,0.77
+R0658,Nadia S. (Melaka) #658,individual,Melaka,0.6137,1,47,0.572
+R0659,Jason W. (Kuala Lumpur) #659,individual,Kuala Lumpur,0.3513,0,23,0.399
+R0660,Nurul H. (Johor) #660,individual,Johor,0.536,1,18,0.56
+R0661,Tabby Tales Shelter 661,shelter,Sarawak,0.98,1,105,0.838
+R0662,Aisyah R. (Selangor) #662,individual,Selangor,0.6549,1,57,0.534
+R0663,Kavitha S. (Negeri Sembilan) #663,individual,Negeri Sembilan,0.8299,1,41,0.809
+R0664,Faizal M. (Melaka) #664,individual,Melaka,0.781,1,22,0.626
+R0665,Mei Ling (Johor) #665,individual,Johor,0.8388,1,34,0.78
+R0666,Hafiz A. (Perak) #666,individual,Perak,0.8648,1,59,0.832
+R0667,Siti Z. (Perak) #667,individual,Perak,0.5999,1,32,0.588
+R0668,Daniel T. (Pulau Pinang) #668,individual,Pulau Pinang,0.4698,1,43,0.555
+R0669,Kind Paws Foster Circle 669,shelter,Perak,0.6129,0,31,0.605
+R0670,Amir K. (Johor) #670,individual,Johor,0.8219,1,33,0.832
+R0671,Joanne L. (Negeri Sembilan) #671,individual,Negeri Sembilan,0.6177,0,82,0.568
+R0672,Catnip Corner Rescue 672,shelter,Selangor,0.5602,1,31,0.534
+R0673,Sharon O. (Pahang) #673,individual,Pahang,0.6129,1,16,0.677
+R0674,Safe Paws TNR Group 674,shelter,Kuala Lumpur,0.8688,0,25,0.86
+R0675,Paws & Hearts Foster Circle 675,shelter,Selangor,0.7409,1,112,0.621
+R0676,Hui Min (Perak) #676,individual,Perak,0.6669,1,20,0.735
+R0677,Rizal I. (Sarawak) #677,individual,Sarawak,0.4615,1,17,0.58
+R0678,Little Whiskers Rescue 678,shelter,Kelantan,0.6612,1,29,0.61
+R0679,Jason W. (Negeri Sembilan) #679,individual,Negeri Sembilan,0.8337,1,43,0.802
+R0680,Nurul H. (Kedah) #680,individual,Kedah,0.7821,1,15,0.757
+R0681,Wagging Tails Foster Circle 681,shelter,Johor,0.4329,1,15,0.469
+R0682,Aisyah R. (Kuala Lumpur) #682,individual,Kuala Lumpur,0.7282,1,76,0.701
+R0683,Sunshine Shelter Care Collective 683,shelter,Putrajaya,0.3737,1,10,0.553
+R0684,Faizal M. (Pulau Pinang) #684,individual,Pulau Pinang,0.4759,1,65,0.573
+R0685,Mei Ling (Melaka) #685,individual,Melaka,0.4542,1,72,0.568
+R0686,Hafiz A. (Pulau Pinang) #686,individual,Pulau Pinang,0.6818,0,40,0.648
+R0687,Siti Z. (Selangor) #687,individual,Selangor,0.8381,1,33,0.839
+R0688,Daniel T. (Johor) #688,individual,Johor,0.8427,0,51,0.834
+R0689,Safe Paws Care Collective 689,shelter,Negeri Sembilan,0.605,1,26,0.706
+R0690,Paws & Hearts Rescue 690,shelter,Putrajaya,0.6815,1,20,0.613
+R0691,Joanne L. (Selangor) #691,individual,Selangor,0.4291,1,104,0.393
+R0692,Second Chance TNR Group 692,shelter,Selangor,0.4859,1,43,0.556
+R0693,Sharon O. (Pulau Pinang) #693,individual,Pulau Pinang,0.3785,1,73,0.49
+R0694,Hope Haven Animal Aid 694,shelter,Selangor,0.5851,1,8,0.684
+R0695,Arun P. (Johor) #695,individual,Johor,0.3358,1,9,0.496
+R0696,Hui Min (Johor) #696,individual,Johor,0.7222,1,62,0.758
+R0697,Rizal I. (Johor) #697,individual,Johor,0.8207,1,79,0.847
+R0698,Sunshine Shelter TNR Group 698,shelter,Pulau Pinang,0.7489,1,100,0.768
+R0699,Jason W. (Selangor) #699,individual,Selangor,0.5389,1,73,0.527

@@ -1,0 +1,17 @@
+services:
+  pawpulse:
+    build: .
+    image: pawpulse:local
+    ports:
+      - "8000:8000"
+    environment:
+      PAWPULSE_DB_PATH: /app/runtime/pawpulse.db
+      PAWPULSE_MIN_DWELL_MS: "900"
+      # Optional: set a shared admin key to protect /api/admin/* (send X-Admin-Key).
+      # PAWPULSE_ADMIN_KEY: change-me
+    volumes:
+      - pawpulse-data:/app/runtime
+    restart: unless-stopped
+
+volumes:
+  pawpulse-data:

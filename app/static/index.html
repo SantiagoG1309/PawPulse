@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PawPulse — AI-guided micro-fundraising for Malaysian rescues</title>
+  <meta name="description" content="PawPulse helps PetFinder.my rescuers raise the right amount at the right time with machine learning, fraud protection and transparent, all-or-nothing micro-fundraising." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="topline">
+    <span><strong>Demo environment</strong> · Synthetic data calibrated to public PetFinder.my statistics · Payments are <strong>simulated</strong> (Stripe/FPX test mode) — no real money moves.</span>
+    <button class="topline-close" id="topline-close" aria-label="Dismiss notice">×</button>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#discover" data-tab-link="discover" aria-label="PawPulse home">
+        <span class="brand-mark" id="brand-mark"></span>
+        <span class="brand-text">
+          <strong>PawPulse</strong>
+          <small>AI-guided micro-fundraising</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-pill active" data-tab="discover">Discover</button>
+        <button class="nav-pill" data-tab="studio">Rescuer Studio</button>
+        <button class="nav-pill" data-tab="community">Community</button>
+        <button class="nav-pill" data-tab="furkeep">FurKeep</button>
+        <button class="nav-pill" data-tab="ops">Ops &amp; Impact</button>
+      </nav>
+      <div class="header-impact" title="Funds released to fully funded missions in this demo world">
+        <span class="dot-live"></span>
+        <span><span id="header-released">RM —</span> released</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== DISCOVER ============================== -->
+    <section class="tab-panel active" id="tab-discover" aria-labelledby="discover-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">PetFinder.my · AI Fur Good hackathon</span>
+          <h1 id="discover-title">Every ringgit reaches a rescue <em>before</em> the deadline.</h1>
+          <p class="hero-sub">PawPulse is an AI-guided micro-fundraising engine for Malaysian rescuers and shelters. We forecast which pets will be overlooked, set the goal that will actually get funded, match each donor to the mission they are most likely to back, and block fraud before it reaches the feed.</p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="hero-browse">Browse urgent missions</button>
+            <button class="btn btn-ghost" data-go-tab="studio">Launch a rescue mission →</button>
+          </div>
+          <div class="impact-strip" id="impact-strip">
+            <div class="impact-tile"><span class="impact-value" id="ov-released">—</span><span class="impact-label">Funds released</span></div>
+            <div class="impact-tile"><span class="impact-value" id="ov-open">—</span><span class="impact-label">Open missions</span></div>
+            <div class="impact-tile"><span class="impact-value" id="ov-funded">—</span><span class="impact-label">Pets fully funded</span></div>
+            <div class="impact-tile"><span class="impact-value" id="ov-fees">—</span><span class="impact-label">Platform fees (5%)</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-card hero-card-main" id="hero-feature-card">
+            <div class="hero-card-top">
+              <span class="chip chip-urgent">AI priority</span>
+              <span class="hero-card-score" id="hero-feature-score">—</span>
+            </div>
+            <div class="hero-avatar" id="hero-feature-avatar"></div>
+            <div class="hero-card-body">
+              <strong id="hero-feature-name">Loading mission…</strong>
+              <span id="hero-feature-meta">—</span>
+            </div>
+            <div class="progress"><div class="progress-fill" id="hero-feature-progress" style="width:0%"></div></div>
+            <div class="hero-card-foot"><span id="hero-feature-raised">—</span><button class="link-btn" id="hero-feature-open">View mission →</button></div>
+          </div>
+          <div class="hero-float hero-float-a">Goal set by AI <strong id="hero-float-goal">RM —</strong></div>
+          <div class="hero-float hero-float-b">Fraud Shield <strong>active</strong></div>
+        </div>
+      </div>
+
+      <section class="digest-section" aria-labelledby="digest-title">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Donor matching model</span>
+            <h2 id="digest-title">Your AI donor digest</h2>
+            <p class="section-sub">Pick a synthetic donor persona. Our propensity model ranks open missions and suggests an ask ladder based on out-of-fold validated behaviour.</p>
+          </div>
+          <label class="inline-field">
+            <span>Viewing as</span>
+            <select id="donor-persona-select" aria-label="Select donor persona"></select>
+          </label>
+        </div>
+        <div class="digest-profile" id="digest-profile"></div>
+        <div class="digest-grid" id="digest-grid"></div>
+      </section>
+
+      <section class="feed-section" aria-labelledby="feed-title">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Urgency model · live scoring</span>
+            <h2 id="feed-title">Rescue missions</h2>
+            <p class="section-sub">Ranked by predicted stall risk, medical need and age — so overlooked pets surface first, not just the newest listings.</p>
+          </div>
+          <div class="segmented" id="status-segmented" role="group" aria-label="Filter by status">
+            <button class="seg active" data-status="open">Open</button>
+            <button class="seg" data-status="funded">Funded</button>
+            <button class="seg" data-status="all">All</button>
+          </div>
+        </div>
+        <div class="filters">
+          <div class="search-wrap">
+            <input type="search" id="feed-search" placeholder="Search pets, breeds, rescuers, states…" aria-label="Search missions" />
+          </div>
+          <div class="chip-group" id="species-chips" role="group" aria-label="Filter by species">
+            <button class="chip-filter active" data-species="">All pets</button>
+            <button class="chip-filter" data-species="2">Cats</button>
+            <button class="chip-filter" data-species="1">Dogs</button>
+          </div>
+          <select id="state-select" aria-label="Filter by state"><option value="">All states</option></select>
+          <select id="sort-select" aria-label="Sort missions">
+            <option value="urgency">Most urgent first</option>
+            <option value="ending">Ending soonest</option>
+            <option value="progress">Closest to goal</option>
+            <option value="newest">Newest</option>
+          </select>
+        </div>
+        <div class="feed-meta"><span id="feed-count">Loading…</span></div>
+        <div class="mission-grid" id="mission-grid"></div>
+        <div class="load-more-wrap"><button class="btn btn-ghost" id="load-more" hidden>Load more missions</button></div>
+      </section>
+    </section>
+
+    <!-- ============================== STUDIO ============================== -->
+    <section class="tab-panel" id="tab-studio" aria-labelledby="studio-title">
+      <div class="page-head">
+        <div>
+          <span class="eyebrow">Rescuer Studio</span>
+          <h1 id="studio-title">Set a goal that actually gets funded.</h1>
+          <p class="page-sub">Describe the rescue. Our funding model simulates every goal from RM 100 to RM 5,000 and picks the amount with the best expected payout at a ≥ 55% chance of success. The Fraud Shield screens the application before it can reach donors.</p>
+        </div>
+        <div class="preset-row">
+          <span class="preset-label">Try a scenario:</span>
+          <button class="btn btn-small btn-ghost preset-btn" data-preset="legit">Real rescue (verified)</button>
+          <button class="btn btn-small btn-ghost preset-btn" data-preset="newbie">New rescuer (unverified)</button>
+          <button class="btn btn-small btn-danger-ghost preset-btn" data-preset="redflag">Red-flag test</button>
+        </div>
+      </div>
+
+      <div class="studio-layout">
+        <form class="card studio-form" id="studio-form" novalidate>
+          <h3>1 · The pet &amp; the story</h3>
+          <div class="form-grid two">
+            <label>Pet name <input id="st-pet-name" name="pet_name" maxlength="32" required /></label>
+            <label>Species
+              <select id="st-species" name="species">
+                <option value="2">Cat</option>
+                <option value="1">Dog</option>
+              </select>
+            </label>
+            <label>Breed <input id="st-breed" name="breed" maxlength="48" value="Mixed Breed" /></label>
+            <label>Age (months) <input id="st-age" name="age_months" type="number" min="0" max="360" step="1" value="14" /></label>
+            <label>Gender
+              <select id="st-gender" name="gender"><option value="2">Female</option><option value="1">Male</option><option value="3">Mixed group</option></select>
+            </label>
+            <label>State
+              <select id="st-state" name="state"></select>
+            </label>
+            <label>Health
+              <select id="st-health" name="health"><option value="1">Healthy</option><option value="2">Minor injury / illness</option><option value="3">Severe injury / illness</option><option value="4">Not sure</option></select>
+            </label>
+            <label>Fee (RM) <input id="st-fee" name="fee" type="number" min="0" max="1000" step="5" value="0" /></label>
+            <label>Vaccinated
+              <select id="st-vaccinated" name="vaccinated"><option value="1">Yes</option><option value="2">No</option><option value="3">Not sure</option></select>
+            </label>
+            <label>Dewormed
+              <select id="st-dewormed" name="dewormed"><option value="1">Yes</option><option value="2">No</option><option value="3">Not sure</option></select>
+            </label>
+            <label>Sterilised
+              <select id="st-sterilized" name="sterilized"><option value="1">Yes</option><option value="2">No</option><option value="3">Not sure</option></select>
+            </label>
+            <div class="form-grid two inner">
+              <label>Photos <input id="st-photo" name="photo_amt" type="number" min="0" max="20" value="6" /></label>
+              <label>Videos <input id="st-video" name="video_amt" type="number" min="0" max="10" value="0" /></label>
+            </div>
+          </div>
+          <label class="full">Description <span class="hint" id="st-desc-count">0 / 2000 characters</span>
+            <textarea id="st-description" name="description" rows="5" maxlength="2000" required></textarea>
+          </label>
+
+          <h3>2 · The funding plan</h3>
+          <div class="form-grid three">
+            <label>Requested goal (RM) <input id="st-goal" name="requested_goal" type="number" min="100" max="10000" step="10" value="450" required /></label>
+            <label>Window (days) <input id="st-duration" name="duration_days" type="number" min="7" max="90" value="30" required /></label>
+            <label>Sponsor match
+              <select id="st-sponsor" name="sponsor_match"><option value="0">None</option><option value="0.5">1:0.5 partial match</option><option value="1">1:1 full match</option></select>
+            </label>
+          </div>
+
+          <h3>3 · Rescuer &amp; contact</h3>
+          <div class="form-grid two">
+            <label>Rescuer / applicant name <input id="st-applicant" name="applicant_name" maxlength="60" required /></label>
+            <label>Organisation type
+              <select id="st-org" name="org_type"><option value="individual">Individual rescuer</option><option value="shelter">Shelter</option><option value="ngo">NGO</option></select>
+            </label>
+            <label>Contact email <input id="st-email" name="contact_email" type="email" maxlength="120" required /></label>
+            <label>Contact phone <input id="st-phone" name="contact_phone" maxlength="20" placeholder="+60123456789" /></label>
+          </div>
+          <label class="checkbox-row"><input type="checkbox" id="st-verified" checked /> <span>Verified rescuer (simulated KYC status)</span></label>
+
+          <details class="advanced" id="st-advanced">
+            <summary>Trust &amp; safety signals <span class="hint">simulated KYC / velocity telemetry</span></summary>
+            <div class="form-grid three">
+              <label>Account age (days) <input id="st-account-age" type="number" min="0" max="3650" value="420" /></label>
+              <label>Campaigns last 30d <input id="st-campaigns" type="number" min="0" max="50" value="1" /></label>
+              <label>Bank change (days ago, 999 = never) <input id="st-bank-days" type="number" min="0" max="999" value="999" /></label>
+              <label>Photo reuse similarity (0-1) <input id="st-photo-reuse" type="number" min="0" max="1" step="0.01" value="0.05" /></label>
+              <label>Donation velocity (1h) <input id="st-velocity" type="number" min="0" max="500" value="2" /></label>
+              <label>Unique IP ratio (0-1) <input id="st-ip-ratio" type="number" min="0" max="1" step="0.01" value="0.92" /></label>
+              <label>Identity mismatch (0-1) <input id="st-mismatch" type="number" min="0" max="1" step="0.01" value="0.05" /></label>
+              <label>Prior fraud flags <input id="st-prior-flags" type="number" min="0" max="20" value="0" /></label>
+              <div class="checkbox-stack">
+                <label class="checkbox-row"><input type="checkbox" id="st-phone-verified" checked /> <span>Phone verified</span></label>
+                <label class="checkbox-row"><input type="checkbox" id="st-id-verified" checked /> <span>ID verified</span></label>
+              </div>
+            </div>
+          </details>
+
+          <div class="hp-field" aria-hidden="true">
+            <label>Website <input type="text" id="st-website" name="website" tabindex="-1" autocomplete="off" /></label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-primary" id="btn-analyze">Analyze with AI</button>
+            <button type="button" class="btn btn-accent" id="btn-publish">Publish mission</button>
+            <span class="form-note">No account needed in demo. Rate-limited and bot-protected.</span>
+          </div>
+          <div class="form-message" id="studio-message" role="status"></div>
+        </form>
+
+        <aside class="studio-results" id="studio-results">
+          <div class="card empty-state" id="studio-empty">
+            <div class="empty-icon">AI</div>
+            <h3>Your AI campaign analysis appears here</h3>
+            <p>Fill in the rescue story (or pick a scenario above) and press <strong>Analyze with AI</strong>. You'll see the stall-risk score, the funding curve, counterfactual tips and the Fraud Shield decision.</p>
+          </div>
+          <div id="studio-panel" hidden>
+            <div class="card ai-summary" id="studio-summary"></div>
+            <div class="card chart-card">
+              <div class="card-head">
+                <div><h3>Funding probability curve</h3><p class="hint">P(fully funded) and expected released funds by goal — model evaluates RM 100 to RM 5,000, chart zooms near your goal</p></div>
+              </div>
+              <div id="studio-curve"></div>
+              <div class="legend"><span><i class="swatch swatch-teal"></i>P(fully funded)</span><span><i class="swatch swatch-dash"></i>Expected released (scaled to peak)</span><span><i class="swatch swatch-coral"></i>Requested goal</span><span><i class="swatch swatch-gold"></i>AI-suggested goal</span></div>
+            </div>
+            <div class="card" id="studio-suggestions"></div>
+            <div class="card fraud-card" id="studio-fraud"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== COMMUNITY ============================== -->
+    <section class="tab-panel" id="tab-community" aria-labelledby="community-title">
+      <div class="page-head">
+        <div>
+          <span class="eyebrow">Community Engagement Award</span>
+          <h1 id="community-title">Verified community challenges.</h1>
+          <p class="page-sub">Rescuers earn recognition points for sharing missions, writing original story boosts and bringing first-time donors. Every action passes through a layered bot filter so the leaderboard reflects real people, not scripts.</p>
+        </div>
+      </div>
+      <div class="community-layout">
+        <div>
+          <div class="challenge-grid" id="challenge-grid"></div>
+          <div class="card anti-bot-card">
+            <h3>How the bot filter works</h3>
+            <ul class="check-list" id="anti-bot-list"></ul>
+            <div class="mini-stats" id="community-stats"></div>
+          </div>
+        </div>
+        <aside>
+          <div class="card leaderboard-card">
+            <div class="card-head"><h3>Leaderboard</h3><span class="chip chip-soft">verified only</span></div>
+            <ol class="leaderboard" id="leaderboard"></ol>
+          </div>
+          <div class="card recent-actions-card">
+            <h3>Recent actions</h3>
+            <ul class="recent-actions" id="recent-actions"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== FURKEEP ============================== -->
+    <section class="tab-panel" id="tab-furkeep" aria-labelledby="furkeep-title">
+      <div class="page-head">
+        <div>
+          <span class="eyebrow">Premium Feature Award · FurKeep Care Plan</span>
+          <h1 id="furkeep-title">Pet owners fund the rescue pool — and get tools that help their own pet.</h1>
+          <p class="page-sub">FurKeep is a RM 5/month digital care plan for pet owners. RM 3 goes straight into the rescue pool and is routed by the urgency model to verified missions. RM 2 keeps PawPulse running. No physical goods, no shipping — purely digital.</p>
+        </div>
+      </div>
+      <div class="premium-layout">
+        <div class="card plan-card">
+          <div class="plan-top">
+            <div>
+              <span class="chip chip-gold">RM 5 / month</span>
+              <h2>FurKeep Care Plan</h2>
+              <p class="hint">Cancel anytime · Simulated payment hook (no real charge)</p>
+            </div>
+            <div class="plan-split" aria-label="RM 5 split: RM 3 rescue pool, RM 2 platform">
+              <div class="split-visual" id="split-visual"></div>
+              <div class="split-legend"><span><i class="swatch swatch-teal"></i>RM 3 rescue pool</span><span><i class="swatch swatch-coral"></i>RM 2 platform</span></div>
+            </div>
+          </div>
+          <ul class="feature-list" id="premium-features"></ul>
+          <div class="plan-stats" id="premium-stats"></div>
+        </div>
+        <div class="card subscribe-card">
+          <h3>Start FurKeep</h3>
+          <form id="premium-form" novalidate>
+            <label>Your name <input id="fu-name" maxlength="40" placeholder="e.g. Nadia Rahman" required /></label>
+            <label>Email <input id="fu-email" type="email" maxlength="120" placeholder="you@example.my" required /></label>
+            <label>Your pet's name <input id="fu-pet" maxlength="30" placeholder="e.g. Mochi" required /></label>
+            <label>Payment method (simulated)
+              <select id="fu-method"><option value="card">Card •••• 4242 (test mode)</option><option value="fpx">FPX online banking (test mode)</option><option value="ewallet">Touch 'n Go eWallet (test mode)</option></select>
+            </label>
+            <div class="hp-field" aria-hidden="true"><label>Website <input type="text" id="fu-website" tabindex="-1" autocomplete="off" /></label></div>
+            <button type="submit" class="btn btn-primary btn-block" id="btn-subscribe">Subscribe for RM 5 (simulated)</button>
+            <div class="form-message" id="premium-message" role="status"></div>
+          </form>
+          <div id="premium-result"></div>
+        </div>
+      </div>
+      <div class="card money-flow-card">
+        <h3>Where the money goes</h3>
+        <div class="money-flow" id="money-flow"></div>
+        <div class="recent-subs" id="recent-subs"></div>
+      </div>
+    </section>
+
+    <!-- ============================== OPS ============================== -->
+    <section class="tab-panel" id="tab-ops" aria-labelledby="ops-title">
+      <div class="page-head">
+        <div>
+          <span class="eyebrow">Ops, Trust &amp; Safety · Budget Deployment</span>
+          <h1 id="ops-title">Operations, model performance &amp; unit economics.</h1>
+          <p class="page-sub">Everything a judge or operator needs in one place: live fraud queue, flagged donations, simulated payouts, ledger, model metrics and a live unit-economics calculator powered by measured inference latency.</p>
+        </div>
+        <div class="ops-actions">
+          <button class="btn btn-small btn-ghost" id="ops-refresh">Refresh all</button>
+          <button class="btn btn-small btn-ghost" id="ops-settle" title="Mark past-deadline open missions as expired and simulate refunds">Settle expired missions</button>
+        </div>
+      </div>
+      <div class="form-message" id="ops-message" role="status"></div>
+
+      <div class="ops-stats" id="ops-stats"></div>
+
+      <div class="ops-grid">
+        <div class="card ops-card ops-ledger-card">
+          <div class="card-head"><h3>Ledger — money buckets</h3><span class="chip chip-soft">double-entry style</span></div>
+          <div id="ops-buckets" class="bucket-grid"></div>
+          <h4>Latest ledger entries</h4>
+          <div class="table-wrap"><table class="data-table" id="ops-ledger-table"></table></div>
+        </div>
+        <div class="card ops-card">
+          <div class="card-head"><h3>Simulated rescuer payouts</h3><span class="chip chip-soft">Stripe Connect test mode</span></div>
+          <div class="payout-totals" id="ops-payout-totals"></div>
+          <div class="table-wrap"><table class="data-table" id="ops-payouts-table"></table></div>
+        </div>
+      </div>
+
+      <div class="ops-grid">
+        <div class="card ops-card">
+          <div class="card-head">
+            <div><h3>Fraud Shield queue</h3><p class="hint">Applications scoring above the review threshold. Approve to publish or reject to keep off the feed.</p></div>
+            <div class="segmented" id="apps-filter">
+              <button class="seg active" data-status="pending">Pending</button>
+              <button class="seg" data-status="approved">Approved</button>
+              <button class="seg" data-status="rejected">Rejected</button>
+            </div>
+          </div>
+          <div id="ops-applications" class="queue-list"></div>
+        </div>
+        <div class="card ops-card">
+          <div class="card-head">
+            <div><h3>Flagged donations</h3><p class="hint">Donations held by velocity / amount / burst rules. Clearing adds them to mission escrow.</p></div>
+          </div>
+          <div id="ops-flagged-donations" class="queue-list"></div>
+        </div>
+      </div>
+
+      <div class="card ops-card" id="model-metrics-card">
+        <div class="card-head"><div><h3>Model performance — validated offline</h3><p class="hint">Same registry, same features as the live app. Full notebook: <code>notebooks/01_modeling_and_validation.ipynb</code></p></div></div>
+        <div class="metrics-grid" id="metrics-grid"></div>
+      </div>
+
+      <div class="card ops-card economics-card">
+        <div class="card-head">
+          <div><h3>Live unit economics calculator</h3><p class="hint">Monthly cost per 1,000 active users vs expected funds raised. Edit assumptions and recalculate; everything is seeded by validation results and measured latency.</p></div>
+          <span class="chip chip-teal" id="econ-live-chip">live API</span>
+        </div>
+        <div class="econ-inputs">
+          <label>Active users (MAU) <input id="econ-users" type="number" min="10" max="1000000" value="1000" /></label>
+          <label>Prompts / user / month <input id="econ-prompts" type="number" step="0.1" value="2.5" /></label>
+          <label>Donate rate / prompt <input id="econ-rate" type="number" step="0.001" value="0.0911" /></label>
+          <label>Avg gift (RM) <input id="econ-gift" type="number" step="1" value="41.43" /></label>
+          <label>FurKeep attach rate <input id="econ-attach" type="number" step="0.01" value="0.05" /></label>
+          <label>Hosting base (RM) <input id="econ-hosting" type="number" step="1" value="30" /></label>
+          <div class="econ-buttons"><button class="btn btn-primary btn-small" id="econ-run">Recalculate</button><button class="btn btn-ghost btn-small" id="econ-reset">Reset to measured</button></div>
+        </div>
+        <div id="econ-loading" class="loading-line" hidden>Running Monte Carlo simulation…</div>
+        <div id="econ-results"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>PawPulse</strong> · Built for the PetFinder.my — AI Fur Good hackathon · Synthetic data only, no PetFinder.my data redistributed · MIT License
+    </div>
+    <div class="footer-links">
+      <a href="/api/health" target="_blank" rel="noopener">API health</a>
+      <a href="/api/metrics" target="_blank" rel="noopener">Model metrics JSON</a>
+      <span>Payments: simulated Stripe/FPX test mode</span>
+    </div>
+  </footer>
+
+  <!-- ============================== DONATE MODAL ============================== -->
+  <div class="modal-backdrop" id="donate-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="donate-title">
+      <button class="modal-close" id="donate-close" aria-label="Close">×</button>
+      <div id="donate-content"></div>
+    </div>
+  </div>
+
+  <!-- ============================== MISSION DETAIL MODAL ============================== -->
+  <div class="modal-backdrop" id="mission-modal" hidden>
+    <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="mission-modal-title">
+      <button class="modal-close" id="mission-modal-close" aria-label="Close">×</button>
+      <div id="mission-modal-content"></div>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
+  <script src="/app-core.js"></script>
+  <script src="/app-discover.js"></script>
+  <script src="/app-studio.js"></script>
+  <script src="/app-community-furkeep.js"></script>
+  <script src="/app-ops.js"></script>
+</body>
+</html>
