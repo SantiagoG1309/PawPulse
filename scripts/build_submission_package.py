@@ -17,6 +17,7 @@ FILES = {
 }
 MEDIA = [
     "cover.png",
+    "kaggle_card_560x280.png",
     "01-discover.png",
     "01c-mission-modal.png",
     "02-studio-analysis.png",

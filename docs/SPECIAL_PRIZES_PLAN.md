@@ -10,7 +10,7 @@ The hackathon awards a Main Track plus three USD 5,000 category prizes. PawPulse
 | **Impact & Viability (30%)** | Real problem, plausible adoption, clear money flow, positive unit economics, safeguards | All-or-nothing escrow with automatic refunds; five funding sources (success fee, tips, FurKeep, sponsors, pass-through processing); RM 6,071 raised per 1,000 active users vs RM 72 infrastructure (88.7% net margin); Monte Carlo P(net > 0) = 100%; human-in-the-loop review for fraud and risky donations. |
 | **Functionality & UX (20%)** | Works on fresh inputs, end-to-end, robust against abuse | Five-tab responsive app; every control calls live APIs; 48 tests cover ML artifacts, happy paths and adversarial edge cases (bot tokens, replay, honeypot, rate limits, malformed/oversized bodies, expiry, refunds, idempotency conflicts). |
 | **Operating Cost & Margin (10%)** | Monthly hosting + inference per 1,000 users vs expected funds | RM 0.072 per active user (hosting RM 30, storage/media RM 12, notifications RM 10, trust & safety RM 20, inference RM 0.004 measured on CPU). Cost per user falls to RM 0.054 at 50k users. Live editable calculator in Ops. |
-| **Writeup & Demo (10%)** | Clear story, who pays, demo under 3 minutes | `WRITEUP.md` = 1,418 words (limit 1,500; verified by script). `DEMO_SCRIPT.md` is timed to 168 s and demonstrates every tab plus the money flows. |
+| **Writeup & Demo (10%)** | Clear story, who pays, demo under 3 minutes | `WRITEUP.md` = 1,418 words raw / 1,403 content words (limit 1,500; Kaggle editor counts 1,398 without the H1; verified by script). `DEMO_SCRIPT.md` is timed to 168 s and the rendered demo runs 152 s, showing every tab plus the money flows. |
 
 ## Main Track
 
@@ -40,10 +40,12 @@ The hackathon awards a Main Track plus three USD 5,000 category prizes. PawPulse
 
 ## Submission assets checklist
 
-- Media Gallery: cover image (`media/cover.png`), nine screenshots across all five tabs (`media/01-discover.png` … `media/06b-ops-economics.png`), and the 152 s demo video (`media/demo-pawpulse.mp4`, pending YouTube upload).
+- Media Gallery (submitted): video https://youtu.be/ZXnLYOvbiaU (152 s, unlisted), seven captioned screenshots (`01-discover`, `02-studio-analysis`, `03-studio-redflag`, `04-community`, `05-furkeep`, `01c-mission-modal`, `06b-ops-economics`), and card image `media/kaggle_card_560x280.png` (`media/cover.png` remains the 1200×630 cover source).
 - Public GitHub repository (MIT): https://github.com/SantiagoG1309/PawPulse
-- Public Kaggle notebook: `notebooks/01_modeling_and_validation.ipynb`.
-- Writeup: `WRITEUP.md` (1,418 words).
+- Live app: https://pawpulse-buoz.onrender.com
+- Public Kaggle dataset: https://www.kaggle.com/datasets/keving1309/pawpulse-repo-pack
+- Kaggle notebook: https://www.kaggle.com/code/keving1309/pawpulse-ai-fur-good-modeling-validation (executed v5, 0 errors; still Private pending phone verification and attached to the submitted writeup, which displays Kaggle's notice that it becomes public automatically after the competition ends). Source: `notebooks/01_modeling_and_validation.ipynb`.
+- Submitted writeup: https://www.kaggle.com/competitions/petfinder-ai-fur-good/writeups/new-writeup-1797625797356 (`WRITEUP.md`, 1,418 raw / 1,403 content words); confirmation screenshot `docs/submission_writeup_submitted.png`.
 
 ## Positioning against typical hackathon entries
 
