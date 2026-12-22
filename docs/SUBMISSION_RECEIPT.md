@@ -17,12 +17,12 @@
 | Submission Track | Main Track |
 | Project Description | `WRITEUP.md` body without leading H1; Kaggle editor count **1398 Words** (limit 1,500) |
 | Word count (repo script) | **1,418 raw words / 1,403 content words**; `scripts/verify_writeup.py` → `RESULT: OK` |
-| Media Gallery | YouTube video `ZXnLYOvbiaU` + 7 captioned screenshots (see below) |
+| Media Gallery | YouTube video `aT58qapFfuQ` + 7 captioned screenshots (see below) |
 | Project Links | 4 external links + private Kaggle notebook + public Kaggle dataset (see below) |
 
 ### Media Gallery (saved in submitted writeup)
 
-- Video: **https://www.youtube.com/watch?v=ZXnLYOvbiaU** — "PawPulse — AI-guided micro-fundraising for PetFinder.my rescuers (demo)", author Kevin Garcia, YouTube ID `ZXnLYOvbiaU`, uploaded **Unlisted**, duration **152.16 s** (≤180 s).
+- Video: **https://www.youtube.com/watch?v=aT58qapFfuQ** — "PawPulse — AI-guided micro-fundraising for PetFinder.my rescuers (demo)", author Kevin Garcia, YouTube ID `aT58qapFfuQ`, uploaded **Unlisted**, duration **161.44 s** (≤180 s), expressive neural voice-over (`en-US-AvaMultilingualNeural` via edge-tts).
 - Screenshots:
   1. `media/01-discover.png` — "Discover — AI-ranked Rescue Missions and donor digest"
   2. `media/02-studio-analysis.png` — "Rescuer Studio — AI goal optimizer and fraud pre-check"
@@ -38,7 +38,7 @@
 |---|---|---|
 | PawPulse Live App | https://pawpulse-buoz.onrender.com | Deployed live app |
 | GitHub Repository - PawPulse | https://github.com/SantiagoG1309/PawPulse | Public, MIT |
-| Demo Video (152 s) | https://youtu.be/ZXnLYOvbiaU | Unlisted YouTube |
+| Demo Video (161 s) | https://youtu.be/aT58qapFfuQ | Unlisted YouTube |
 | Modeling & Validation Notebook | https://github.com/SantiagoG1309/PawPulse/blob/main/notebooks/01_modeling_and_validation.ipynb | Notebook source mirror |
 | PawPulse AI Fur Good Modeling Validation | https://www.kaggle.com/code/keving1309/pawpulse-ai-fur-good-modeling-validation | Kaggle Notebook, executed v5 COMPLETE, 22 cells / 7 figures / 0 errors. Still Private because Kaggle requires phone verification to publish now; attached to the submitted writeup, which shows Kaggle's notice: *"Private Notebook. This notebook will become public once the competition ends."* |
 | PawPulse Synthetic Repo Pack: Data, Models, Code | https://www.kaggle.com/datasets/keving1309/pawpulse-repo-pack | Public Kaggle Dataset, ~10 MB, 36 files, synthetic data + artifacts + code |
@@ -67,6 +67,6 @@
 
 - GitHub: https://github.com/SantiagoG1309/PawPulse — public, MIT `LICENSE`, `main`.
 - Commit `9e0201e` deployed to Render; later commits add the 560×280 Kaggle card, keepalive workflow, submission receipt and updated links/statuses in `README.md`, `DEMO_SCRIPT.md`, `docs/SUBMISSION_CHECKLIST.md`, `docs/SPECIAL_PRIZES_PLAN.md`, `kaggle_submission/README.md` and `scripts/build_submission_package.py`.
-- Local verification: 48 pytest tests passed; notebook 22 cells / 11 code cells / 7 figures / 0 errors; writeup verifier `RESULT: OK`; demo video 152.16 s (9,208,836 bytes, 1280×720 H.264/AAC).
+- Local verification: 48 pytest tests passed; notebook 22 cells / 11 code cells / 7 figures / 0 errors; writeup verifier `RESULT: OK`; demo video 161.44 s (10,050,276 bytes, 1280×720 H.264/AAC, neural voice-over).
 - Rules accepted on competition page: *"You have accepted the rules for this competition."*
 - Post-submission changes are allowed by retracting/editing/resubmitting until the 28 Feb 2027 deadline; the entry remains submitted unless manually retracted.

@@ -13,11 +13,11 @@ Confirmation screenshot: [`submission_writeup_submitted.png`](submission_writeup
 |---|---|---|
 | Working entry testable on fresh inputs | **Done** | Local app at `http://localhost:8000`; live at https://pawpulse-buoz.onrender.com; fresh DB auto-seeds on start; 48 automated tests |
 | Writeup, ≤1,500 words (target 1,350–1,490) | **Done & submitted** | `WRITEUP.md` = 1,418 words (raw tokens) / 1,403 content words; Kaggle editor displayed 1,398 words for the body without the H1; `python scripts/verify_writeup.py` prints `RESULT: OK` |
-| Demo video ≤3 minutes | **Done & linked** | `media/demo-pawpulse.mp4` — 152.16 s, 1280×720 H.264/AAC, 9,208,836 bytes, 13 narration segments (synthetic Windows Zira TTS). Uploaded **Unlisted** on YouTube: https://youtu.be/ZXnLYOvbiaU (ID `ZXnLYOvbiaU`) and embedded in the submitted writeup Media Gallery |
+| Demo video ≤3 minutes | **Done & linked** | `media/demo-pawpulse.mp4` — 161.44 s, 1280×720 H.264/AAC, 10,050,276 bytes, 13 narration segments (expressive neural Microsoft Ava TTS via `edge-tts`, no longer the robotic Windows Zira voice). Uploaded **Unlisted** on YouTube: https://youtu.be/aT58qapFfuQ (ID `aT58qapFfuQ`) and embedded in the submitted writeup Media Gallery |
 | Reproducible public notebook | **Executed v5, attached to submitted writeup** | `keving1309/pawpulse-ai-fur-good-modeling-validation` — 22 cells, 7 figures, 0 errors, v5 COMPLETE (https://www.kaggle.com/code/keving1309/pawpulse-ai-fur-good-modeling-validation). Still **Private** because Kaggle requires phone verification to make a notebook public immediately; the submitted writeup shows Kaggle's notice: *"Private Notebook. This notebook will become public once the competition ends."* Competition overview also notes private notebooks attached to a writeup become public automatically after the deadline. Public dataset pack: https://www.kaggle.com/datasets/keving1309/pawpulse-repo-pack |
 | Public GitHub repository (OSI license) | **Done** | MIT `LICENSE`; https://github.com/SantiagoG1309/PawPulse (`main`, public) |
 | Public live project link | **Done** | https://pawpulse-buoz.onrender.com — Render free Web Service (Docker), commit `9e0201e`; `/health` and `/api/health` verified HTTP 200. Keepalive workflow `.github/workflows/keepalive.yml` pings `/health` every 10 minutes (first request after long idle may cold-start ~50 s) |
-| Media Gallery: cover/card, screenshots, video | **Done** | Card `media/kaggle_card_560x280.png` (560×280) uploaded; video `https://www.youtube.com/watch?v=ZXnLYOvbiaU` recognized; 7 captioned screenshots uploaded: `01-discover.png`, `02-studio-analysis.png`, `03-studio-redflag.png`, `04-community.png`, `05-furkeep.png`, `01c-mission-modal.png`, `06b-ops-economics.png` |
+| Media Gallery: cover/card, screenshots, video | **Done** | Card `media/kaggle_card_560x280.png` (560×280) uploaded; video `https://www.youtube.com/watch?v=aT58qapFfuQ` recognized; 7 captioned screenshots uploaded: `01-discover.png`, `02-studio-analysis.png`, `03-studio-redflag.png`, `04-community.png`, `05-furkeep.png`, `01c-mission-modal.png`, `06b-ops-economics.png` |
 | Project links | **Done** | External links: live app, GitHub repo, YouTube demo, GitHub notebook; Kaggle resources: private notebook `PawPulse AI Fur Good Modeling Validation` and public dataset `PawPulse Synthetic Repo Pack: Data, Models, Code` |
 | No competition data redistributed | **Compliant** | All `data/` files are synthetic (`src/ml/generator.py`); repo never downloads PetFinder.my data |
 | Purely digital fundraising | **Compliant** | No physical merchandise, warehousing or delivery; all payments simulated test mode |
@@ -37,11 +37,11 @@ Confirmation screenshot: [`submission_writeup_submitted.png`](submission_writeup
 **Overview / body:** `WRITEUP.md` without the leading H1; Kaggle editor displayed **1398 Words** (limit 1,500). Do not append extra sections in the Kaggle editor without re-running `scripts/verify_writeup.py`.
 
 **Attachments (saved in submitted writeup):**
-- Media Gallery: YouTube video `https://www.youtube.com/watch?v=ZXnLYOvbiaU` + 7 captioned screenshots (`01-discover`, `02-studio-analysis`, `03-studio-redflag`, `04-community`, `05-furkeep`, `01c-mission-modal`, `06b-ops-economics`).
+- Media Gallery: YouTube video `https://www.youtube.com/watch?v=aT58qapFfuQ` + 7 captioned screenshots (`01-discover`, `02-studio-analysis`, `03-studio-redflag`, `04-community`, `05-furkeep`, `01c-mission-modal`, `06b-ops-economics`).
 - Project links:
   - PawPulse Live App — https://pawpulse-buoz.onrender.com
   - GitHub Repository - PawPulse — https://github.com/SantiagoG1309/PawPulse
-  - Demo Video (152 s) — https://youtu.be/ZXnLYOvbiaU
+  - Demo Video (161 s) — https://youtu.be/aT58qapFfuQ
   - Modeling & Validation Notebook — https://github.com/SantiagoG1309/PawPulse/blob/main/notebooks/01_modeling_and_validation.ipynb
   - Kaggle Notebook — `PawPulse AI Fur Good Modeling Validation` (Private; becomes public after competition ends)
   - Kaggle Dataset — `PawPulse Synthetic Repo Pack: Data, Models, Code` (Public)
@@ -94,7 +94,7 @@ After deployment, set `PAWPULSE_ADMIN_KEY` to a private value and share the head
 
 ## 6. Demo video (done — `media/demo-pawpulse.mp4`)
 
-**Uploaded unlisted:** https://youtu.be/ZXnLYOvbiaU — title *"PawPulse — AI-guided micro-fundraising for PetFinder.my rescuers (demo)"*, channel Kevin Garcia, video ID `ZXnLYOvbiaU`. Source: 152.16 s, 1280×720, H.264 + AAC, 9,208,836 bytes, 13 narration segments, zero browser console errors during capture; synthetic Windows System.Speech (Zira) voice-over. Embedded in the submitted Kaggle writeup Media Gallery.
+**Uploaded unlisted:** https://youtu.be/aT58qapFfuQ — title *"PawPulse — AI-guided micro-fundraising for PetFinder.my rescuers (demo)"*, channel Kevin Garcia, video ID `aT58qapFfuQ`. Source: 161.44 s, 1280×720, H.264 + AAC, 10,050,276 bytes, 13 narration segments, zero browser console errors during capture; expressive neural voice-over (`en-US-AvaMultilingualNeural` via `edge-tts`, replacing the earlier robotic Windows Zira narration). Embedded in the submitted Kaggle writeup Media Gallery.
 
 Regenerate it at any time:
 
@@ -102,7 +102,7 @@ Regenerate it at any time:
 # 1. fresh world (stop the running server first, delete data\pawpulse.db*, then start the server)
 .\start.ps1 -ResetDb
 # 2. in a second terminal
-.\.venv\Scripts\python.exe -m pip install playwright     # dev-only dependency for recording
+.\.venv\Scripts\python.exe -m pip install playwright edge-tts   # dev-only recording + neural TTS dependencies
 .\.venv\Scripts\python.exe scripts\synth_demo_voice.py
 .\.venv\Scripts\python.exe scripts\record_demo.py
 ```
@@ -127,13 +127,13 @@ Optional improvement for the final judging round: re-record with a human voice f
 ## 9. Known gaps / optional polish
 
 - [x] GitHub repository pushed publicly: https://github.com/SantiagoG1309/PawPulse (MIT, public, `main`).
-- [x] Demo video rendered locally: `media/demo-pawpulse.mp4` (152 s, 720p, voice-over).
+- [x] Demo video rendered locally: `media/demo-pawpulse.mp4` (161 s, 720p, neural voice-over).
 - [x] Writeup verified: `WRITEUP.md` 1,418 words (raw) / 1,403 content words; 48 tests passing; notebook executed 0 errors.
-- [x] Demo video uploaded to YouTube (unlisted) and linked in the Media Gallery: https://youtu.be/ZXnLYOvbiaU.
+- [x] Demo video uploaded to YouTube (unlisted) and linked in the Media Gallery: https://youtu.be/aT58qapFfuQ.
 - [x] Live public URL deployed: https://pawpulse-buoz.onrender.com.
 - [x] Kaggle dataset uploaded publicly; Kaggle notebook executed v5 and attached to the submitted writeup. Immediate public notebook visibility remains gated by Kaggle phone verification; it becomes public after the competition ends via the writeup attachment.
 - [x] Kaggle writeup submitted with title, subtitle, card, track, Media Gallery (video + 7 screenshots), Project Description and Project Links.
 
 ### Optional: re-record in your own voice
 
-The uploaded video uses the built-in synthetic Windows voice. To replace it: `.\start.ps1 -ResetDb`, open `http://localhost:8000` at 1280×800+, follow `DEMO_SCRIPT.md` second by second in OBS / Xbox Game Bar (`Win+G`), keep it under 180 s, upload the result to YouTube (unlisted), and edit the writeup Media Gallery video URL before the deadline.
+The uploaded video now uses a natural neural voice (Microsoft Ava via `edge-tts`) instead of the robotic Windows Zira voice. To replace it with your own voice: `.\start.ps1 -ResetDb`, open `http://localhost:8000` at 1280×800+, follow `DEMO_SCRIPT.md` second by second in OBS / Xbox Game Bar (`Win+G`), keep it under 180 s, upload the result to YouTube (unlisted), and edit the writeup Media Gallery video URL before the deadline.

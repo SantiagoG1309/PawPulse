@@ -1,6 +1,6 @@
 # PawPulse demo video script (target: 168 s, hard limit 180 s)
 
-> **Reference recording (152 s, uploaded unlisted):** `media/demo-pawpulse.mp4` — a real screen capture of the app on a fresh database with a synthesised voice-over (Windows Zira TTS), produced by `scripts/record_demo.py` + `scripts/demo_segments.py`. It is published as an unlisted YouTube video at **https://youtu.be/ZXnLYOvbiaU** and embedded in the submitted Kaggle writeup Media Gallery. For the strongest submission, re-record it in your own voice using the timed table below; the narration in `scripts/demo_segments.py` is the same 13-beat structure.
+> **Reference recording (161 s, uploaded unlisted):** `media/demo-pawpulse.mp4` — a real screen capture of the app on a fresh database with an expressive neural voice-over (`en-US-AvaMultilingualNeural` via `edge-tts`), produced by `scripts/record_demo.py` + `scripts/demo_segments.py`. It is published as an unlisted YouTube video at **https://youtu.be/aT58qapFfuQ** and embedded in the submitted Kaggle writeup Media Gallery. For the strongest submission, re-record it in your own voice using the timed table below; the narration in `scripts/demo_segments.py` is the same 13-beat structure.
 
 **Recording setup:** fresh database (`.\start.ps1 -ResetDb`), browser at 1280×800 or wider, 100% zoom, one tab at `http://localhost:8000`. Record screen + microphone (OBS Studio, Xbox Game Bar `Win+G`, or Loom). Do one dry run; keep the mouse deliberate. Total spoken word budget is about 420 words.
 
@@ -26,4 +26,4 @@
 - [ ] Test the exact click path once before recording so seeded names and buttons match.
 - [ ] Close notifications, hide browser bookmarks bar, use a clean profile at 1280×800 minimum.
 - [ ] Keep total runtime under 180 s; trim the Community and Ops segments first if over time.
-- [x] Upload unlisted YouTube video, add the link to the Kaggle Media Gallery and `docs/SUBMISSION_CHECKLIST.md`. — done: https://youtu.be/ZXnLYOvbiaU (unlisted) and embedded in the submitted writeup Media Gallery.
+- [x] Upload unlisted YouTube video, add the link to the Kaggle Media Gallery and `docs/SUBMISSION_CHECKLIST.md`. — done: https://youtu.be/aT58qapFfuQ (unlisted) and embedded in the submitted writeup Media Gallery.
