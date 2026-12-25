@@ -41,18 +41,19 @@
 | Demo Video (161 s) | https://youtu.be/aT58qapFfuQ | Unlisted YouTube |
 | Modeling & Validation Notebook | https://github.com/SantiagoG1309/PawPulse/blob/main/notebooks/01_modeling_and_validation.ipynb | Notebook source mirror |
 | PawPulse AI Fur Good Modeling Validation | https://www.kaggle.com/code/keving1309/pawpulse-ai-fur-good-modeling-validation | Kaggle Notebook, executed v5 COMPLETE, 22 cells / 7 figures / 0 errors. Still Private because Kaggle requires phone verification to publish now; attached to the submitted writeup, which shows Kaggle's notice: *"Private Notebook. This notebook will become public once the competition ends."* |
-| PawPulse Synthetic Repo Pack: Data, Models, Code | https://www.kaggle.com/datasets/keving1309/pawpulse-repo-pack | Public Kaggle Dataset, ~10 MB, 36 files, synthetic data + artifacts + code |
+| PawPulse Synthetic Repo Pack: Data, Models, Code | https://www.kaggle.com/datasets/keving1309/pawpulse-repo-pack | Public Kaggle Dataset, ~4.2 MB (zip), 35 files: synthetic CSVs, trained artifacts and `src/ml/` code |
 
 ## Live deployment verification
 
 - URL: **https://pawpulse-buoz.onrender.com**
 - Host: Render free Web Service `PawPulse` (Docker), service ID `srv-dcip1lmtlv9c738ijq6g`, deploy `dep-dcip1lutlv9c738ijqr0`, commit `9e0201e2b371e0ccf6a0bd14caf2f299ea0338ed`.
-- Latest verification (19 Dec 2026):
-  - `GET /` → HTTP 200, 27,174 bytes, contains `PawPulse`.
-  - `GET /health` → HTTP 200 `{"status":"ok","service":"pawpulse"}`.
+- Latest verification (24 Dec 2026):
+  - `GET /` → HTTP 200, 27,174 bytes, contains `PawPulse`; full local E2E run of all 13 demo flows passed with 0 page errors and 0 console errors.
+  - `GET /health` → HTTP 200 `{"status":"ok","service":"pawpulse"}` (first request after sleep may briefly return 502 while Render cold-starts; retry succeeds).
   - `GET /api/health` → HTTP 200 `{"status":"ok","product":"PawPulse","version":"1.0.0","database":"ready","missions_in_world":140,"payments":"simulated_test_mode"}`.
   - `GET /api/admin/economics?active_users=1000` → HTTP 200; RM 6,071.29 raised, RM 72.01 infra/inference (RM 0.072/user, 1.19% of funds raised), RM 638.53 revenue, RM 566.52 net, 88.7% margin; AI uplift +RM 951.12 (+20.93%) vs RM 4,545.17 baseline.
-- Cold start: Render free tier may sleep after idle; first request can take ~50 s. `.github/workflows/keepalive.yml` pings `/health` every 10 minutes.
+  - Live Playwright smoke test on Render: Discover, Studio analysis, Community, FurKeep and Ops economics all loaded with 0 page errors, 0 console errors and 0 failed network responses.
+- Cold start: Render free tier may sleep after idle; first request can take ~50 s. `.github/workflows/keepalive.yml` pings `/health` every 10 minutes and retries Render cold starts for up to ~3 minutes.
 - Payments are simulated (`simulated_test_mode`): `sim_dona_*`, `sim_furk_*`, payouts `simulated_paid`.
 
 ## Model and economics summary (from `artifacts/metrics.json`, 16 Dec 2026)
@@ -67,6 +68,6 @@
 
 - GitHub: https://github.com/SantiagoG1309/PawPulse — public, MIT `LICENSE`, `main`.
 - Commit `9e0201e` deployed to Render; later commits add the 560×280 Kaggle card, keepalive workflow, submission receipt and updated links/statuses in `README.md`, `DEMO_SCRIPT.md`, `docs/SUBMISSION_CHECKLIST.md`, `docs/SPECIAL_PRIZES_PLAN.md`, `kaggle_submission/README.md` and `scripts/build_submission_package.py`.
-- Local verification: 48 pytest tests passed; notebook 22 cells / 11 code cells / 7 figures / 0 errors; writeup verifier `RESULT: OK`; demo video 161.44 s (10,050,276 bytes, 1280×720 H.264/AAC, neural voice-over).
+- Local verification (24 Dec 2026): 48 pytest tests passed; notebook 22 cells / 11 code cells / 7 figures / 0 errors; writeup verifier `RESULT: OK`; demo video 161.44 s (10,050,276 bytes, 1280×720 H.264/AAC, neural voice-over, full ffmpeg decode OK); local fresh-DB Playwright E2E passed all 13 demo flows with 0 page/console errors; `kaggle_submission` rebuilt byte-identical to root files.
 - Rules accepted on competition page: *"You have accepted the rules for this competition."*
 - Post-submission changes are allowed by retracting/editing/resubmitting until the 28 Feb 2027 deadline; the entry remains submitted unless manually retracted.
